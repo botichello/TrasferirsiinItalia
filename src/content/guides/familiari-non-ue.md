@@ -4,8 +4,8 @@ description: How a non-EU spouse or relative of an EU citizen settles in Italy �
 metaDescription: "How a non-EU spouse or relative of an EU citizen settles in Italy: entry, the 5-year carta di soggiorno, and their rights."
 step: 8
 journey: eu-residency
-lastVerified: 2026-07-10
-reviewBy: 2027-01-10
+lastVerified: 2026-12-21
+reviewBy: 2027-04-30
 regionScope: national
 documents:
   - Application form (Mod. 209 in Questura practice)
@@ -16,26 +16,42 @@ documents:
   - Evidence of sufficient resources (when residing as self-sufficient)
   - 4 passport photos
   - Marca da bollo €16 (Questura practice)
+  - Receipt of the €30.46 postal payment for the electronic card
 sources:
   - title: 'Normattiva — D.Lgs. 6 febbraio 2007, n. 30 (attuazione direttiva 2004/38/CE)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30!vig='
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: "Ministero dell'Interno — Residence card for foreign family members of an EU citizen"
     url: 'https://sdg.interno.gov.it/en/d4-residence-another-member-state'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: 'Your Europe — Residence card of non-EU family members of EU citizens'
     url: 'https://europa.eu/youreurope/citizens/residence/documents-formalities/non-eu-family-members-residence-card/index_en.htm'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: 'Polizia di Stato (Questura di Milano) — Carta di soggiorno per familiari non UE'
     url: 'https://questure.poliziadistato.it/it/Milano/articolo/119060dc46cc21c95971814849'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
+  - title: 'Your Europe — Travel documents for non-EU family members'
+    url: 'https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-family/index_en.htm'
+    accessed: 2026-12-21
+  - title: 'European Commission (DG HOME) — The Entry/Exit System is fully operational since 10 April 2026. Who is exempt?'
+    url: 'https://home-affairs.ec.europa.eu/news/entry-exit-system-fully-operational-10-april-2026-who-exempt-2026-07-27_en'
+    accessed: 2026-12-21
+  - title: 'Polizia di Stato (Questura di Treviso) — Documenti per i titoli di soggiorno dei familiari di cittadini italiani e UE (16/05/2024)'
+    url: 'https://questure.poliziadistato.it/statics/21/9_-titoli_soggiorno_-familiari_cittadini_ue_maggio_24.pdf?lang=it'
+    accessed: 2026-12-21
+  - title: 'Polizia di Stato (Questura di Bergamo) — Carta di soggiorno UE per familiare di cittadino UE: documenti per il primo rilascio'
+    url: 'https://questure.poliziadistato.it/statics/13/carta-di-soggiorno-familiare-ue---primo-rilascio.pdf?lang=it'
+    accessed: 2026-12-21
+  - title: 'Poste Italiane — Richiedi il permesso o la carta di soggiorno'
+    url: 'https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno'
+    accessed: 2026-12-21
 faq:
   - q: Does my non-EU spouse need a visa to enter Italy?
     a: Only if their nationality requires one — and that visa must be issued free of charge and with priority. A valid family-member residence card issued by any EU country replaces the visa entirely.
   - q: Is the carta di soggiorno the same as a permesso di soggiorno?
-    a: No. It is a distinct 5-year card under EU free-movement law, largely declaratory of rights the family member already holds, and issuance is essentially free apart from materials costs.
+    a: No. It is a distinct 5-year card under EU free-movement law, largely declaratory of rights the family member already holds. By statute issuance is free apart from the cost of materials — in practice €30.46 for the electronic card plus a €16 marca da bollo.
   - q: Can my spouse work while the application is pending?
-    a: Yes — family members may take up any employed or self-employed work, and holding the physical card is not a precondition for exercising that right (art. 19, D.Lgs. 30/2007).
+    a: Yes — family members may take up any employed or self-employed work except activities the law reserves for Italian citizens, and holding the physical card is not a precondition for exercising that right (art. 19, D.Lgs. 30/2007).
   - q: What happens after 5 years?
     a: After 5 years of continuous legal residence with the EU citizen, the family member acquires permanent residence and swaps the card for a carta di soggiorno permanente, issued by the Questura within 90 days.
 ---
@@ -71,8 +87,14 @@ with a case-by-case assessment (art. 3).
 
 A valid **passport** is the basic requirement. A visa is needed only if the
 family member's nationality requires one — and then it must be issued **free
-of charge, with priority**. A family-member residence card already issued by
-any EU country **replaces the visa** and even prevents passport stamping.
+of charge, with priority**. A valid family-member residence card **replaces
+the visa**, whichever EU country issued it, and a passport shown with the card
+is not stamped (art. 5).
+
+Since 10 April 2026 the EU **Entry/Exit System (EES)** is fully operational at
+Schengen external borders. A non-EU family member who does not yet hold a
+residence card or permit is registered in it on arrival (fingerprints and
+facial image); holders of a card or permit are exempt.
 
 ## The carta di soggiorno (5 years)
 
@@ -83,8 +105,9 @@ protects them while the application is processed. The card:
 
 - is valid **5 years** from issue (electronic format only since 3 August
   2023 — old paper cards are no longer valid);
-- is essentially **free** — the statute allows only reimbursement of
-  materials (Questura practice adds a €16 marca da bollo);
+- is **free** by statute apart from the cost of materials (art. 10) — in
+  practice €30.46 for the electronic card and a €16 marca da bollo, plus €30
+  to Poste when the application is filed by kit;
 - survives absences up to 6 months a year (12 for serious reasons such as
   pregnancy, illness, study, or work postings).
 
@@ -98,10 +121,11 @@ attestato.
 
 ## Working and equal treatment
 
-Family members may take up **any employed or self-employed activity** and
-enjoy **equal treatment with Italian citizens** (art. 19) — including SSN
-enrolment rights alongside the EU citizen. Possession of the physical card is
-not a precondition for exercising these rights.
+Family members may take up **any employed or self-employed activity**, except
+those the law reserves for Italian citizens, and enjoy **equal treatment with
+Italian citizens** (art. 19) — including SSN enrolment rights alongside the EU
+citizen. Possession of the physical card is not a precondition for exercising
+these rights.
 
 ## After 5 years: permanent residence
 
@@ -116,8 +140,8 @@ consecutive years of absence.
 - **Applying before the EU citizen has registered** at the anagrafe — the
   Questura requires that attestato; sequence the applications.
 - **Unlegalised foreign certificates.** Marriage and birth certificates
-  issued abroad must be translated and legalised or apostilled — the single
-  most common cause of rejected files.
+  issued abroad must be translated and legalised or apostilled; the Questura's
+  own document lists require it.
 - **Confusing the card with an ordinary permesso di soggiorno** — the
   free-movement card follows different, more favourable rules.
 - **Still holding a paper-format card** — invalid since August 2023; convert

@@ -5,8 +5,8 @@ metaDescription: "Come il familiare non UE di un cittadino UE si stabilisce in I
 step: 8
 journey: eu-residency
 lang: it
-lastVerified: 2026-07-10
-reviewBy: 2027-01-10
+lastVerified: 2026-12-21
+reviewBy: 2027-04-30
 regionScope: national
 documents:
   - Modulo di domanda (Mod. 209 nella prassi delle Questure)
@@ -17,26 +17,42 @@ documents:
   - Prova di risorse sufficienti (in caso di soggiorno come autosufficiente)
   - 4 foto formato tessera
   - Marca da bollo da 16 € (prassi della Questura)
+  - Ricevuta del bollettino postale da 30,46 € per la carta elettronica
 sources:
   - title: 'Normattiva — D.Lgs. 6 febbraio 2007, n. 30 (attuazione direttiva 2004/38/CE)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30!vig='
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: "Ministero dell'Interno — Residence card for foreign family members of an EU citizen"
     url: 'https://sdg.interno.gov.it/en/d4-residence-another-member-state'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: 'Your Europe — Residence card of non-EU family members of EU citizens'
     url: 'https://europa.eu/youreurope/citizens/residence/documents-formalities/non-eu-family-members-residence-card/index_en.htm'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
   - title: 'Polizia di Stato (Questura di Milano) — Carta di soggiorno per familiari non UE'
     url: 'https://questure.poliziadistato.it/it/Milano/articolo/119060dc46cc21c95971814849'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
+  - title: 'Your Europe — Travel documents for non-EU family members'
+    url: 'https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-family/index_en.htm'
+    accessed: 2026-12-21
+  - title: 'European Commission (DG HOME) — The Entry/Exit System is fully operational since 10 April 2026. Who is exempt?'
+    url: 'https://home-affairs.ec.europa.eu/news/entry-exit-system-fully-operational-10-april-2026-who-exempt-2026-07-27_en'
+    accessed: 2026-12-21
+  - title: 'Polizia di Stato (Questura di Treviso) — Documenti per i titoli di soggiorno dei familiari di cittadini italiani e UE (16/05/2024)'
+    url: 'https://questure.poliziadistato.it/statics/21/9_-titoli_soggiorno_-familiari_cittadini_ue_maggio_24.pdf?lang=it'
+    accessed: 2026-12-21
+  - title: 'Polizia di Stato (Questura di Bergamo) — Carta di soggiorno UE per familiare di cittadino UE: documenti per il primo rilascio'
+    url: 'https://questure.poliziadistato.it/statics/13/carta-di-soggiorno-familiare-ue---primo-rilascio.pdf?lang=it'
+    accessed: 2026-12-21
+  - title: 'Poste Italiane — Richiedi il permesso o la carta di soggiorno'
+    url: 'https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno'
+    accessed: 2026-12-21
 faq:
   - q: Il mio coniuge non UE ha bisogno di un visto per entrare in Italia?
     a: Solo se la sua nazionalità lo richiede — e in tal caso il visto va rilasciato gratuitamente e con priorità. Una carta di soggiorno di familiare in corso di validità, rilasciata da qualsiasi Paese UE, sostituisce del tutto il visto.
   - q: La carta di soggiorno è la stessa cosa del permesso di soggiorno?
-    a: No. È una carta quinquennale distinta, prevista dal diritto UE di libera circolazione, in gran parte dichiarativa di diritti che il familiare già possiede, e il rilascio è essenzialmente gratuito a parte i costi dei materiali.
+    a: No. È una carta quinquennale distinta, prevista dal diritto UE di libera circolazione, in gran parte dichiarativa di diritti che il familiare già possiede. Per legge il rilascio è gratuito, salvo il rimborso del costo dei materiali — in pratica 30,46 € per la carta elettronica più una marca da bollo da 16 €.
   - q: Il mio coniuge può lavorare mentre la domanda è in lavorazione?
-    a: Sì — i familiari possono svolgere qualsiasi attività di lavoro subordinato o autonomo, e il possesso della carta fisica non è una condizione per esercitare questo diritto (art. 19, D.Lgs. 30/2007).
+    a: Sì — i familiari possono svolgere qualsiasi attività di lavoro subordinato o autonomo, escluse quelle che la legge riserva ai cittadini italiani, e il possesso della carta fisica non è una condizione per esercitare questo diritto (art. 19, D.Lgs. 30/2007).
   - q: Cosa succede dopo 5 anni?
     a: Dopo 5 anni di soggiorno legale e continuativo con il cittadino UE, il familiare acquisisce il diritto di soggiorno permanente e sostituisce la carta con la carta di soggiorno permanente, rilasciata dalla Questura entro 90 giorni.
 ---
@@ -72,9 +88,15 @@ Gli altri familiari a carico o conviventi, e il partner con cui esista una
 
 Il requisito di base è un **passaporto** in corso di validità. Il visto serve
 solo se la nazionalità del familiare lo richiede — e in tal caso va rilasciato
-**gratuitamente e con priorità**. Una carta di soggiorno di familiare già
-rilasciata da qualsiasi Paese UE **sostituisce il visto** ed evita perfino il
-timbro sul passaporto.
+**gratuitamente e con priorità**. Una carta di soggiorno di familiare in corso
+di validità **sostituisce il visto**, qualunque Paese UE l'abbia rilasciata, e
+quando viene esibita non si appongono timbri sul passaporto (art. 5).
+
+Dal 10 aprile 2026 il **sistema di ingressi/uscite (EES)** dell'UE è
+pienamente operativo alle frontiere esterne Schengen. Il familiare non UE che
+non ha ancora una carta o un permesso di soggiorno viene registrato all'arrivo
+(impronte digitali e immagine del volto); chi ha già la carta o il permesso ne
+è esente.
 
 ## La carta di soggiorno (5 anni)
 
@@ -85,8 +107,9 @@ il kit postale negli uffici postali abilitati). Viene rilasciata subito una
 
 - vale **5 anni** dal rilascio (solo in formato elettronico dal 3 agosto 2023
   — le vecchie carte cartacee non sono più valide);
-- è essenzialmente **gratuita** — la legge consente solo il rimborso dei costi
-  dei materiali (la prassi delle Questure aggiunge una marca da bollo da 16 €);
+- è **gratuita** per legge, salvo il rimborso del costo dei materiali
+  (art. 10) — in pratica 30,46 € per la carta elettronica e una marca da bollo
+  da 16 €, più 30 € a Poste se la domanda è presentata con il kit;
 - resiste ad assenze fino a 6 mesi l'anno (12 per motivi gravi come
   gravidanza, malattia, studio o distacchi di lavoro).
 
@@ -101,8 +124,9 @@ cittadino UE.
 ## Lavoro e parità di trattamento
 
 I familiari possono svolgere **qualsiasi attività di lavoro subordinato o
-autonomo** e godono della **parità di trattamento con i cittadini italiani**
-(art. 19) — compreso il diritto di iscriversi al SSN insieme al cittadino UE.
+autonomo**, escluse quelle che la legge riserva ai cittadini italiani, e godono
+della **parità di trattamento con i cittadini italiani** (art. 19) — compreso
+il diritto di iscriversi al SSN insieme al cittadino UE.
 Il possesso della carta fisica non è una condizione per esercitare questi
 diritti.
 
@@ -120,8 +144,8 @@ perde solo dopo 2 anni consecutivi di assenza.
   all'anagrafe — la Questura richiede quell'attestato; rispetta la sequenza
   delle pratiche.
 - **Certificati esteri non legalizzati.** I certificati di matrimonio e di
-  nascita rilasciati all'estero vanno tradotti e legalizzati o apostillati —
-  la causa più frequente in assoluto di pratiche respinte.
+  nascita rilasciati all'estero vanno tradotti e legalizzati o apostillati:
+  lo richiedono gli elenchi dei documenti delle Questure.
 - **Confondere la carta con un normale permesso di soggiorno** — la carta
   della libera circolazione segue regole diverse e più favorevoli.
 - **Avere ancora la carta in formato cartaceo** — non più valida da agosto

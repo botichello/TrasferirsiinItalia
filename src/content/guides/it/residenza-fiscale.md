@@ -5,8 +5,8 @@ metaDescription: "Quando chi si trasferisce diventa fiscalmente residente in Ita
 step: 7
 journey: eu-residency
 lang: it
-lastVerified: 2026-08-03
-reviewBy: 2026-12-01
+lastVerified: 2026-12-21
+reviewBy: 2027-01-31
 regionScope: national
 documents:
   - Documenti che fissano la data di arrivo (inizio del contratto di affitto, contratto di lavoro, documenti di viaggio)
@@ -16,43 +16,43 @@ documents:
 sources:
   - title: 'Agenzia delle Entrate — Residence for tax purposes'
     url: 'https://www.agenziaentrate.gov.it/portale/web/english/residence-for-tax-purposes'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — D.P.R. 917/1986 (TUIR), art. 2 (testo vigente)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art2!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — TUIR art. 3, comma 1 (base imponibile: residenti e non residenti)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art3!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — TUIR art. 11, comma 1 (aliquote IRPEF per scaglioni)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art11!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — L. 30 dicembre 2025, n. 199, art. 1 (bilancio 2026; il comma 3 porta il secondo scaglione al 33%)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — D.lgs 19 giugno 2026, n. 117 (nuovo testo unico delle imposte sui redditi, in applicazione dal 1-1-2027)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — How and when to file a tax return'
     url: 'https://www.agenziaentrate.gov.it/portale/web/english/how-and-when-to-file-a-tax-return'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: "Agenzia delle Entrate — Attestato di residenza fiscale contro le doppie imposizioni: che cos'è"
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/infogen-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — Attestato di residenza fiscale: come ottenerlo (canali, delega)'
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/come-ottenere-attestazione-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — Attestato di residenza fiscale: costo (nessuna imposta di bollo)'
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/costo-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Normattiva — D.L. 167/1990 art. 4 (dichiarazione annuale di investimenti, attività estere e cripto-attività)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1990-06-28;167~art4!vig='
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Normattiva — D.L. 201/2011 art. 19, commi 13-20 (IVIE 1,06%, IVAFE 2 per mille)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-12-06;201~art19!vig='
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Your Europe — Income taxes abroad'
     url: 'https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
 faq:
   - q: Divento fiscalmente residente in Italia dal giorno in cui arrivo?
     a: No — lo status si valuta sull'anno solare. Sei fiscalmente residente per un anno solo se residenza, domicilio, presenza fisica o iscrizione anagrafica copre la maggior parte del periodo d'imposta — almeno 183 giorni, 184 negli anni bisestili.
@@ -235,9 +235,14 @@ imposte sui redditi in un nuovo *testo unico* che si applica dal **1° gennaio
 
 La sostanza della residenza fiscale resta. La **numerazione no**: l'art. 2
 rimane l'art. 2, ma il regime dei neo-residenti passa dall'art. 24-bis
-all'art. 246. Da gennaio, chi cita «art. 24-bis TUIR» sta citando un testo
-abrogato — ed è per questo che questa pagina è da riverificare **prima** del
-passaggio, non sei mesi dopo.
+all'art. 246. Da gennaio, chi cita «art. 24-bis TUIR» sta citando un testo abrogato.
+
+*Riverificato il 21 dicembre 2026:* la decorrenza è confermata — nessun decreto
+di fine anno l'ha rinviata. L'art. 377 del nuovo testo unico fissa
+l'applicazione dal 1° gennaio 2027 e l'art. 376 elenca gli articoli del TUIR
+abrogati. Le citazioni normative di questa pagina sono quelle vigenti fino al
+31 dicembre 2026; subito dopo il passaggio saranno aggiornate alla nuova
+numerazione (è la prossima revisione programmata).
 
 ## Passo successivo
 

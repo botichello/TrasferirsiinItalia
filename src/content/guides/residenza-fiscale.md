@@ -4,8 +4,8 @@ description: When a newcomer becomes an Italian tax resident — the post-2024 c
 metaDescription: "When a newcomer becomes an Italian tax resident: the post-2024 criteria, worldwide taxation, and your first return."
 step: 7
 journey: eu-residency
-lastVerified: 2026-08-03
-reviewBy: 2026-12-01
+lastVerified: 2026-12-21
+reviewBy: 2027-01-31
 regionScope: national
 documents:
   - Records fixing your arrival date (lease start, employment contract, travel records)
@@ -15,43 +15,43 @@ documents:
 sources:
   - title: 'Agenzia delle Entrate — Residence for tax purposes'
     url: 'https://www.agenziaentrate.gov.it/portale/web/english/residence-for-tax-purposes'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — D.P.R. 917/1986 (TUIR), art. 2 (testo vigente)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art2!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — TUIR art. 3, comma 1 (base imponibile: residenti vs non residenti)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art3!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — TUIR art. 11, comma 1 (aliquote IRPEF per scaglioni)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art11!vig='
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — L. 30 dicembre 2025, n. 199, art. 1 (bilancio 2026; comma 3 cuts the second IRPEF band to 33%)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Normattiva — D.lgs 19 giugno 2026, n. 117 (new consolidated income tax code, applies from 1-1-2027)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — How and when to file a tax return'
     url: 'https://www.agenziaentrate.gov.it/portale/web/english/how-and-when-to-file-a-tax-return'
-    accessed: 2026-08-03
+    accessed: 2026-12-21
   - title: "Agenzia delle Entrate — Attestato di residenza fiscale contro le doppie imposizioni: che cos'è"
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/infogen-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — Attestato di residenza fiscale: come ottenerlo (channels, delegation)'
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/come-ottenere-attestazione-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Agenzia delle Entrate — Attestato di residenza fiscale: costo (no stamp duty)'
     url: 'https://www.agenziaentrate.gov.it/portale/attestato-di-residenza-fiscale-contro-le-doppie-imposizioni/costo-attestato-di-residenza-fiscale-contro-le-doppie-imposizioni-cittadini'
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Normattiva — D.L. 167/1990 art. 4 (annual declaration of foreign investments, financial assets and crypto-assets)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1990-06-28;167~art4!vig='
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Normattiva — D.L. 201/2011 art. 19, commi 13-20 (IVIE 1.06%, IVAFE 2 per mille)'
     url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-12-06;201~art19!vig='
-    accessed: 2026-08-09
+    accessed: 2026-12-21
   - title: 'Your Europe — Income taxes abroad'
     url: 'https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm'
-    accessed: 2026-07-10
+    accessed: 2026-12-21
 faq:
   - q: Do I become an Italian tax resident the day I arrive?
     a: No — the status is assessed over the calendar year. You are tax resident for a year only if residence, domicile, physical presence, or anagrafe registration covers the majority of it — at least 183 days, 184 in a leap year.
@@ -215,9 +215,13 @@ unico* applying from **1 January 2027**, repealing artt. 1 to 191 of the TUIR.
 
 The substance of tax residency carries over. The **numbering does not**: art. 2
 stays art. 2, but the new-residents regime moves from art. 24-bis to art. 246.
-From January, anything citing "art. 24-bis TUIR" is quoting a repealed text —
-which is why this page is due for re-verification **before** the cutover rather
-than six months after it.
+From January, anything citing "art. 24-bis TUIR" is quoting a repealed text.
+
+*Re-verified 21 December 2026:* the start date stands — no year-end decree has
+postponed it. Art. 377 of the new code fixes the 1 January 2027 application
+date, and art. 376 lists the TUIR articles it repeals. The statute citations on
+this page are the ones valid through 31 December 2026; they will be re-pointed
+at the new numbering just after the cutover (the next scheduled review).
 
 ## Next step
 

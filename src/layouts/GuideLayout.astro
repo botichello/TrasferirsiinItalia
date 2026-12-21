@@ -193,6 +193,7 @@ const schemaNodes = [
     inLanguage: locale,
     steps: sections.map((s) => s.name),
     faq: data.faq,
+    sources: sources.map((s) => ({ title: s.title, url: s.url })),
   }),
   breadcrumbNode(canonicalUrl, crumbs),
 ];

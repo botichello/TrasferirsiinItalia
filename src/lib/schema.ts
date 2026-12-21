@@ -59,6 +59,8 @@ export interface GuideNodeInput {
   /** Section headings of the guide, emitted as HowTo steps. */
   steps?: string[];
   faq?: { q: string; a: string }[];
+  /** The page's primary sources, emitted as machine-readable citations. */
+  sources?: { title: string; url: string }[];
 }
 
 /**
@@ -78,6 +80,7 @@ export function guideNodes({
   inLanguage,
   steps = [],
   faq = [],
+  sources = [],
 }: GuideNodeInput): SchemaNode[] {
   const nodes: SchemaNode[] = [
     {
@@ -89,8 +92,15 @@ export function guideNodes({
       inLanguage,
       dateModified,
       ...(datePublished && { datePublished }),
+      isAccessibleForFree: true,
       mainEntityOfPage: ref(ids.webPage(canonical)),
       publisher: ref(ids.organization(site)),
+      // The citability contract, machine-readable: the official sources the
+      // guide is based on, so an assistant can attribute each claim to the
+      // primary authority rather than to us.
+      ...(sources.length > 0 && {
+        citation: sources.map((s) => ({ '@type': 'WebPage', name: s.title, url: s.url })),
+      }),
       ...(steps.length > 0 && {
         step: steps.map((name, i) => ({
           '@type': 'HowToStep',

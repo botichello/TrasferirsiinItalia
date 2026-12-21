@@ -15,9 +15,9 @@ sources:
   - title: 'Comune della Spezia — Ufficio Pratiche Anagrafiche'
     url: 'https://www.comune.laspezia.it/amministrazione/uffici/ufficio-pratiche-anagrafiche'
     accessed: 2026-07-21
-  - title: 'ANPR — Accedi ai servizi al cittadino'
-    url: 'https://www.anagrafenazionale.interno.it/servizi-al-cittadino/'
-    accessed: 2026-07-21
+  - title: 'ANPR — Area cittadino (accesso ai servizi)'
+    url: 'https://www.anagrafenazionale.interno.it/area-cittadino/'
+    accessed: 2026-12-21
 ---
 
 Alla **Spezia** l'ufficio anagrafe (*Anagrafe – Demografia e statistica*) si

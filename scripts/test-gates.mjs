@@ -121,9 +121,9 @@ const stripLiteral = (dir, literal, replacement) => {
  * round into a false fixture failure, and the registry is what both gates
  * compare the page against in the first place.
  */
-const BANKING_VERIFIED = readFileSync(join(SRC, 'data/orientation-pages.mjs'), 'utf8')
-  .match(/'src\/pages\/banking\.astro'[^}]*lastVerified: '([0-9-]+)'/)?.[1];
-if (!BANKING_VERIFIED) throw new Error('fixture drift: no lastVerified for banking in the registry');
+const ORIENT_VERIFIED = readFileSync(join(SRC, 'data/orientation-pages.mjs'), 'utf8')
+  .match(/'src\/pages\/renting\.astro'[^}]*lastVerified: '([0-9-]+)'/)?.[1];
+if (!ORIENT_VERIFIED) throw new Error('fixture drift: no lastVerified for renting in the registry');
 
 // ---- Input floors: a gate fed a near-empty tree must fail, not pass ----------
 // One representative case per input type; every gate carries the same guard.
@@ -136,7 +136,7 @@ const emptyDist = (d) => {
 
 const HOME = 'index.html';
 const GUIDE = 'eu-citizens/residency/codice-fiscale/index.html';
-const ORIENT = 'banking/index.html';
+const ORIENT = 'renting/index.html';
 
 // Each case: inject one fault, expect the gate to report `expect`.
 const seoCases = [
@@ -173,7 +173,7 @@ const seoCases = [
     name: 'canonical points off-site',
     expect: 'canonical off-site',
     break: (d) =>
-      patch(d, ORIENT, 'rel="canonical" href="https://www.trasferirsiinitalia.com/banking"', 'rel="canonical" href="https://example.com/banking"'),
+      patch(d, ORIENT, 'rel="canonical" href="https://www.trasferirsiinitalia.com/renting"', 'rel="canonical" href="https://example.com/renting"'),
   },
   {
     name: 'JSON-LD malformed',
@@ -227,25 +227,25 @@ const seoCases = [
   {
     name: 'og:image file absent from dist',
     expect: 'og:image file missing from dist',
-    break: (d) => unlinkSync(join(d, 'og/banking.png')),
+    break: (d) => unlinkSync(join(d, 'og/renting.png')),
   },
   {
     name: 'hreflang code typo (was invisible to the URL-only check)',
     expect: 'unexpected hreflang code: xx',
     break: (d) =>
-      patch(d, 'it/banking/index.html', '<link rel="alternate" hreflang="en"', '<link rel="alternate" hreflang="xx"'),
+      patch(d, 'it/renting/index.html', '<link rel="alternate" hreflang="en"', '<link rel="alternate" hreflang="xx"'),
   },
   {
     name: 'hreflang set not reciprocated by the twin',
     expect: 'not reciprocated',
     break: (d) =>
-      patch(d, 'it/banking/index.html', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/banking"', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/driving"'),
+      patch(d, 'it/renting/index.html', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/renting"', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/driving"'),
   },
   {
     name: 'hreflang points to a page that does not exist',
     expect: 'points to missing page',
     break: (d) =>
-      patch(d, ORIENT, 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/banking"', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/nope"'),
+      patch(d, ORIENT, 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/renting"', 'hreflang="it" href="https://www.trasferirsiinitalia.com/it/nope"'),
   },
   {
     name: 'two elements share an id',
@@ -283,7 +283,7 @@ const seoCases = [
   {
     name: 'orientation dateModified drifts from the registry',
     expect: '!= registry lastVerified',
-    break: (d) => patch(d, ORIENT, `"dateModified":"${BANKING_VERIFIED}"`, '"dateModified":"2020-01-01"'),
+    break: (d) => patch(d, ORIENT, `"dateModified":"${ORIENT_VERIFIED}"`, '"dateModified":"2020-01-01"'),
   },
   {
     name: 'guide loses its HowTo schema (JSON-LD still parses)',
@@ -358,7 +358,7 @@ const seoCases = [
     name: 'sitemap advertises a page that was not built',
     expect: 'in sitemap but no page built',
     break: (d) =>
-      patch(d, 'sitemap-0.xml', '<url><loc>https://www.trasferirsiinitalia.com/banking</loc>', '<url><loc>https://www.trasferirsiinitalia.com/ghost-page</loc>'),
+      patch(d, 'sitemap-0.xml', '<url><loc>https://www.trasferirsiinitalia.com/renting</loc>', '<url><loc>https://www.trasferirsiinitalia.com/ghost-page</loc>'),
   },
   {
     name: 'sitemap <lastmod> drifts from the date the page states',
@@ -416,14 +416,14 @@ const seoCases = [
   },
   {
     name: 'llms.txt drops an orientation page',
-    expect: '/llms.txt: does not list /banking',
+    expect: '/llms.txt: does not list /renting',
     break: (d) =>
       write(
         d,
         'llms.txt',
         read(d, 'llms.txt')
           .split('\n')
-          .filter((l) => !l.includes('/banking)'))
+          .filter((l) => !l.includes('/renting)'))
           .join('\n'),
       ),
   },
@@ -450,7 +450,7 @@ const seoCases = [
 // so it is the one that most needs proving.
 const MD = 'src/content/guides/codice-fiscale.md';
 const REGISTRY = 'src/data/orientation-pages.mjs';
-const PAGE = 'src/pages/banking.astro';
+const PAGE = 'src/pages/renting.astro';
 const COUNTRIES = 'src/data/source-countries.mjs';
 
 const freshnessCases = [
@@ -487,13 +487,13 @@ const freshnessCases = [
   {
     name: 'on-page verified date drifts from the registry',
     expect: '!= registry lastVerified',
-    break: (d) => patch(d, PAGE, `<time datetime="${BANKING_VERIFIED}"`, '<time datetime="2019-05-05"'),
+    break: (d) => patch(d, PAGE, `<time datetime="${ORIENT_VERIFIED}"`, '<time datetime="2019-05-05"'),
   },
   {
     name: 'orientation page not registered',
     expect: 'not registered in src/data/orientation-pages.mjs',
     break: (d) =>
-      write(d, REGISTRY, read(d, REGISTRY).replace(/\n *\{ en: 'src\/pages\/banking\.astro'[\s\S]*?\},/, '')),
+      write(d, REGISTRY, read(d, REGISTRY).replace(/\n *\{ en: 'src\/pages\/renting\.astro'[\s\S]*?\},/, '')),
   },
   {
     name: 'registered page loses its disclaimer',
@@ -719,7 +719,7 @@ const proseCases = [
 // Each case changes a figure in ONE language only, which is exactly how a
 // translation drifts in practice: someone corrects the copy they were reading.
 const IT_GUIDE = 'src/content/guides/it/servizio-sanitario.md';
-const IT_ORIENT = 'src/pages/it/banking.astro';
+const IT_ORIENT = 'src/pages/it/renting.astro';
 
 const twinCases = [
   {

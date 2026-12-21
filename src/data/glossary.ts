@@ -271,14 +271,14 @@ export const glossary: GlossaryTerm[] = [
     term: 'Conto di base',
     en: 'The basic payment account every bank, Poste Italiane and payment institution must offer to any consumer staying legally in the EU — regardless of place of residence, and expressly including asylum seekers and people with no fixed abode (art. 126-noviesdecies TUB). One all-inclusive annual fee, no overdraft — and free outright with an ISEE below €11,600, or on a pension up to €18,000 (DM 70/2018).',
     it: 'Il conto di pagamento che ogni banca, Poste Italiane e istituto di pagamento deve offrire a qualunque consumatore che soggiorni legalmente nell’UE — a prescindere dal luogo di residenza, e includendo espressamente richiedenti asilo e persone senza fissa dimora (art. 126-noviesdecies TUB). Un canone annuo onnicomprensivo, senza fido — e gratuito con ISEE inferiore a 11.600 €, o con pensione fino a 18.000 € (DM 70/2018).',
-    guide: '/banking',
+    guide: '/eu-citizens/residency/conto-corrente',
   },
   {
     slug: 'imposta-di-bollo',
     term: 'Imposta di bollo (conto corrente)',
     en: 'Stamp duty on account statements: €34.20 a year for individuals, not due when the average annual balance stays at or below €5,000 (Tariffa DPR 642/1972 art. 13, as amended by D.L. 201/2011).',
     it: 'L’imposta sugli estratti conto: 34,20 € l’anno per le persone fisiche, non dovuta se la giacenza media annua non supera 5.000 € (Tariffa DPR 642/1972 art. 13, come modificato dal D.L. 201/2011).',
-    guide: '/banking',
+    guide: '/eu-citizens/residency/conto-corrente',
   },
   {
     slug: 'passaporto-per-animali',

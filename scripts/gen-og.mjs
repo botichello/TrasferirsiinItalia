@@ -100,7 +100,6 @@ const HUBS = [
   ['renting', 'Renting a home in Italy', 'Affittare casa in Italia'],
   ['schools', 'School: enrolling your children', 'Scuola: iscrivere i figli'],
   ['driving', 'Driving on a foreign licence', 'Guidare con la patente estera'],
-  ['banking', 'Opening a bank account', 'Aprire un conto bancario'],
   ['pets', 'Moving with a dog or cat', 'Trasferirsi con cane o gatto'],
   ['from-united-states', 'Moving from the United States', 'Trasferirsi dagli Stati Uniti'],
   ['from-us-arriving', 'Arriving from the United States', 'Arrivare dagli Stati Uniti'],

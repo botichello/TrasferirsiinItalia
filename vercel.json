@@ -16,7 +16,9 @@
       "has": [{ "type": "host", "value": "trasferirsiinitalia.vercel.app" }],
       "destination": "https://www.trasferirsiinitalia.com/:path*",
       "permanent": true
-    }
+    },
+    { "source": "/banking", "destination": "/eu-citizens/residency/conto-corrente", "permanent": true },
+    { "source": "/it/banking", "destination": "/it/eu-citizens/residency/conto-corrente", "permanent": true }
   ],
   "headers": [
     {

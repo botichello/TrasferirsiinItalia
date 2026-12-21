@@ -1,5 +1,5 @@
 export interface OrientationPage {
-  /** Repo-relative path of the English page, e.g. 'src/pages/banking.astro'. */
+  /** Repo-relative path of the English page, e.g. 'src/pages/renting.astro'. */
   en: string;
   /** Repo-relative path of the Italian twin. */
   it: string;

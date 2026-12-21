@@ -280,14 +280,14 @@ try {
     '/non-eu', '/non-eu/blue-card', '/non-eu/digital-nomad', '/non-eu/elective-residence',
     '/non-eu/family-reunification', '/non-eu/long-term-residence', '/non-eu/study-visa',
     '/from/united-states', '/from/united-states/arriving', '/from/united-states/taxes',
-    '/banking', '/citizenship', '/driving', '/pets', '/renting', '/schools',
+    '/citizenship', '/driving', '/pets', '/renting', '/schools',
     '/it', '/it/start', '/it/checklist', '/it/glossary', '/it/updates', '/it/sources',
     '/it/cities', '/it/regions', '/it/how-we-verify', '/it/about', '/it/search?q=Firenze',
     '/it/eu-citizens/residency/codice-fiscale',
     '/it/cities/firenze/residency/iscrizione-anagrafica',
     '/it/regions/toscana/residency/servizio-sanitario',
     '/it/non-eu', '/it/non-eu/digital-nomad', '/it/from/united-states',
-    '/it/from/united-states/taxes', '/it/banking', '/it/citizenship', '/it/driving',
+    '/it/from/united-states/taxes', '/it/citizenship', '/it/driving',
     '/it/pets', '/it/renting', '/it/schools',
   ];
 

@@ -12,7 +12,7 @@ import type { Locale } from '../i18n/ui';
 export type { OrientationPage };
 export const pages: OrientationPage[] = orientationPages;
 
-/** '/banking', '/non-eu/blue-card', … (English, unprefixed). */
+/** '/renting', '/non-eu/blue-card', … (English, unprefixed). */
 export const pathOf = (entry: OrientationPage): string => orientationUrl(entry);
 
 /** Localized page title. */

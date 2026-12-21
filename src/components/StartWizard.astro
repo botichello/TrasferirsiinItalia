@@ -55,7 +55,6 @@ const c =
           'Pagine di orientamento sulle cose che il percorso non copre. Scegliendo la tua situazione, quelle che ti riguardano più da vicino vengono evidenziate.',
         also: [
           { href: '/renting', label: 'Affittare casa', note: 'Senza contratto registrato non ti iscrivi all’anagrafe: l’affitto viene prima del passo 2.', when: '' },
-          { href: '/banking', label: 'Aprire un conto bancario', note: 'Il conto di base è un diritto anche senza residenza; gratuito con pensione fino a 18.000 € l’anno.', when: 'pensioner inactive' },
           { href: '/driving', label: 'Guidare con la patente estera', note: 'La patente UE vale fino alla scadenza; quella extra-UE un anno dall’iscrizione anagrafica.', when: '' },
           { href: '/schools', label: 'Iscrivere i figli a scuola', note: 'Obbligo dai 6 ai 16 anni, e l’iscrizione si può chiedere in qualunque momento dell’anno.', when: 'family' },
           { href: '/citizenship', label: 'Cittadinanza italiana', note: 'Per i cittadini UE la naturalizzazione arriva dopo 4 anni di residenza, non 10.', when: '' },
@@ -99,7 +98,6 @@ const c =
           'Orientation pages for the things the journey itself does not cover. Pick your situation above and the ones that bear on it most are highlighted.',
         also: [
           { href: '/renting', label: 'Renting a home', note: 'Without a registered lease you cannot register residency — renting comes before step 2.', when: '' },
-          { href: '/banking', label: 'Opening a bank account', note: 'The conto di base is a right even without residency; free on a pension up to €18,000 a year.', when: 'pensioner inactive' },
           { href: '/driving', label: 'Driving on a foreign licence', note: 'An EU licence lasts to its expiry; a non-EU one, one year from residence registration.', when: '' },
           { href: '/schools', label: 'Enrolling children in school', note: 'Compulsory from 6 to 16, and you can enrol at any point in the school year.', when: 'family' },
           { href: '/citizenship', label: 'Italian citizenship', note: 'For EU citizens naturalisation comes after 4 years of residence, not 10.', when: '' },
@@ -264,7 +262,7 @@ const c =
       rows.forEach((r) => {
         // "Beyond the eight steps" cards carry a space-separated list of the
         // situations they bear on most ('' = everyone). They are highlighted
-        // but never dimmed: renting or banking stay relevant to every reader,
+        // but never dimmed: renting or driving stay relevant to every reader,
         // so fading them would misinform rather than focus.
         const any = r.dataset.statusAny;
         if (any !== undefined) {

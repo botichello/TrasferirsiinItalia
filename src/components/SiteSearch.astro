@@ -1,0 +1,173 @@
+---
+/**
+ * Full-text search over the built site, backed by Pagefind. The index is
+ * generated after `astro build` (see the `build` script) from every page that
+ * marks its <main> with `data-pagefind-body` — the self-canonical, indexable
+ * pages — and is split by <html lang>, so each locale searches its own pages.
+ *
+ * The index does not exist under `astro dev`; the island says so instead of
+ * failing silently.
+ */
+import { getLocale } from '../i18n/ui';
+
+const locale = getLocale(Astro.url);
+const s =
+  locale === 'it'
+    ? {
+        label: 'Cerca',
+        placeholder: 'Cerca…',
+        idle: 'Cerca nel testo completo di guide, città, regioni e glossario.',
+        loading: 'Caricamento dell’indice…',
+        none: 'Nessun risultato. Prova con meno parole o con un termine diverso.',
+        one: 'risultato',
+        many: 'risultati',
+        error: 'Impossibile caricare l’indice di ricerca.',
+        kinds: { guide: 'Guida nazionale', city: 'Città', region: 'Regione', glossary: 'Glossario', page: 'Pagina' },
+      }
+    : {
+        label: 'Search',
+        placeholder: 'Search…',
+        idle: 'Searches the full text of every guide, city, region and glossary page.',
+        loading: 'Loading the index…',
+        none: 'No results. Try fewer words or a different term.',
+        one: 'result',
+        many: 'results',
+        error: 'Could not load the search index.',
+        kinds: { guide: 'National guide', city: 'City', region: 'Region', glossary: 'Glossary', page: 'Page' },
+      };
+---
+
+<form class="mt-6" role="search" data-search-form>
+  <input
+    type="search"
+    name="q"
+    data-search-input
+    placeholder={s.placeholder}
+    autocomplete="off"
+    aria-label={s.label}
+    class="w-full rounded-lg border border-line bg-surface px-4 py-3 text-base focus:border-brand-500 focus:outline-none"
+  />
+</form>
+
+<p class="mt-4 text-sm text-muted" role="status" data-search-status data-strings={JSON.stringify(s)}>
+  {s.idle}
+</p>
+<ul class="mt-4 divide-y divide-line" data-search-results></ul>
+
+<script>
+  type Strings = {
+    idle: string;
+    loading: string;
+    none: string;
+    one: string;
+    many: string;
+    error: string;
+    kinds: Record<'guide' | 'city' | 'region' | 'glossary' | 'page', string>;
+  };
+  type Hit = { url: string; excerpt: string; meta: { title?: string } };
+  type Pagefind = {
+    options: (opts: object) => Promise<void>;
+    init: () => Promise<void>;
+    debouncedSearch: (
+      q: string,
+      opts?: object,
+      ms?: number,
+    ) => Promise<{ results: { data: () => Promise<Hit> }[] } | null>;
+  };
+
+  const MAX_RESULTS = 15;
+
+  const form = document.querySelector<HTMLFormElement>('[data-search-form]');
+  const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+  const status = document.querySelector<HTMLElement>('[data-search-status]');
+  const list = document.querySelector<HTMLUListElement>('[data-search-results]');
+  const s: Strings = JSON.parse(status?.dataset.strings ?? '{}');
+
+  let engine: Promise<Pagefind> | undefined;
+  const load = () => {
+    // A runtime path, so the bundler leaves the import alone: the file is
+    // written into dist/ by Pagefind after Astro has finished building.
+    const path = '/pagefind/pagefind.js';
+    engine ??= import(/* @vite-ignore */ path).then(async (pf: Pagefind) => {
+      // A city or region page is indexed on its short local section alone, and
+      // the default length normalisation would rank 20 of those above the
+      // national guide that actually answers the question.
+      await pf.options({ ranking: { pageLength: 0.3 } });
+      await pf.init();
+      return pf;
+    });
+    return engine;
+  };
+
+  const kindOf = (url: string) => {
+    const path = url.replace(/^\/it(?=\/|$)/, '');
+    if (path.startsWith('/cities/')) return s.kinds.city;
+    if (path.startsWith('/regions/')) return s.kinds.region;
+    if (path.startsWith('/eu-citizens/')) return s.kinds.guide;
+    if (path.startsWith('/glossary')) return s.kinds.glossary;
+    return s.kinds.page;
+  };
+
+  function render(hits: Hit[], total: number) {
+    if (!list || !status) return;
+    list.replaceChildren(
+      ...hits.map((hit) => {
+        const url = hit.url.replace(/\/$/, '') || '/';
+        const li = document.createElement('li');
+        li.className = 'py-3';
+        const a = document.createElement('a');
+        a.href = url;
+        a.className = 'font-medium text-link hover:underline';
+        a.textContent = hit.meta.title ?? url;
+        const kind = document.createElement('div');
+        kind.className = 'text-sm text-muted';
+        kind.textContent = kindOf(url);
+        const excerpt = document.createElement('p');
+        excerpt.className = 'mt-1 text-sm text-muted';
+        // Pagefind escapes the page text and adds only <mark> around matches.
+        excerpt.innerHTML = hit.excerpt;
+        li.append(a, kind, excerpt);
+        return li;
+      }),
+    );
+    status.textContent = total === 0 ? s.none : `${total} ${total === 1 ? s.one : s.many}`;
+  }
+
+  async function search(query: string) {
+    if (!list || !status) return;
+    const q = query.trim();
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q);
+    else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+
+    if (!q) {
+      list.replaceChildren();
+      status.textContent = s.idle;
+      return;
+    }
+    try {
+      const pf = await load();
+      const found = await pf.debouncedSearch(q, {}, 150);
+      if (found === null) return; // superseded by a newer keystroke
+      const hits = await Promise.all(found.results.slice(0, MAX_RESULTS).map((r) => r.data()));
+      render(hits, found.results.length);
+    } catch {
+      list.replaceChildren();
+      status.textContent = s.error;
+    }
+  }
+
+  input?.addEventListener('input', () => search(input.value));
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (input) search(input.value);
+  });
+
+  const initial = new URLSearchParams(location.search).get('q');
+  if (initial && input) {
+    input.value = initial;
+    if (status) status.textContent = s.loading;
+    search(initial);
+  }
+</script>

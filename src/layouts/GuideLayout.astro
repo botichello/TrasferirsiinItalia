@@ -15,6 +15,7 @@ import { guideSlug } from '../lib/guides';
 import { getFileHistory, getFirstPublished } from '../lib/updates';
 import { breadcrumbNode, guideNodes } from '../lib/schema';
 import { glossary } from '../data/glossary';
+import { exonyms } from '../data/exonyms';
 
 /** A place context (a region or a city) that scopes the guide. */
 export interface Place {
@@ -75,6 +76,7 @@ const placeLabel = place
     ? `${place.name} · ${place.regionName}`
     : place.name
   : '';
+const localTitle = place ? (localHeading ?? `In ${place.name}`) : '';
 
 // Head/OG title only — the visible <h1> stays `data.title`, and the place is
 // shown in the eyebrow and breadcrumb. Place-led rather than place-suffixed:
@@ -209,6 +211,7 @@ const schemaNodes = [
   ogImage={`/og/${locale === 'it' ? 'it/' : ''}${slug}.png`}
   schema={schemaNodes}
   datePublished={getFirstPublished(historyKey)}
+  searchWholeMain={!place}
 >
   <nav class="mb-6 text-sm text-muted" aria-label="Breadcrumb">
     <a href={homeHref} class="hover:text-ink">{t.home}</a>
@@ -260,6 +263,30 @@ const schemaNodes = [
 
   <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_230px] lg:gap-12">
     <div class="min-w-0">
+      {
+        /* A verified local overlay is what distinguishes this page from the
+           national guide, so it leads. */
+        place && localNote && (
+          <section
+            id="local-specifics"
+            class="mb-10 rounded-lg border-l-4 border-brand-500 bg-brand-50/60 p-6"
+            data-pagefind-body={canonical ? undefined : ''}
+          >
+            <h2
+              class="font-serif text-2xl"
+              data-alias={place.citySlug ? exonyms[place.citySlug] : undefined}
+              data-pagefind-index-attrs="data-alias"
+            >
+              {localTitle}
+            </h2>
+            <div class="prose mt-3">
+              <slot name="local-note" />
+            </div>
+            <p class="mt-4 text-sm text-muted">{t.localLead}</p>
+          </section>
+        )
+      }
+
       <article class="prose">
         <slot />
       </article>
@@ -269,19 +296,15 @@ const schemaNodes = [
       {slug === 'servizio-sanitario' && <SsnCostEstimator />}
 
       {
-        place && (
+        /* No verified overlay: the honest "nothing local yet" note stays after
+           the national text it defers to. */
+        place && !localNote && (
           <section
             id="local-specifics"
             class="mt-10 rounded-lg border-l-4 border-brand-500 bg-brand-50/60 p-6"
           >
-            <h2 class="font-serif text-2xl">{localHeading ?? `In ${place.name}`}</h2>
-            {localNote ? (
-              <div class="prose mt-3">
-                <slot name="local-note" />
-              </div>
-            ) : (
-              <p class="mt-3 text-muted">{localFallback}</p>
-            )}
+            <h2 class="font-serif text-2xl">{localTitle}</h2>
+            <p class="mt-3 text-muted">{localFallback}</p>
           </section>
         )
       }
@@ -391,6 +414,13 @@ const schemaNodes = [
           <nav class="sticky top-8 border-l border-line pl-5 text-sm">
             <p class="font-medium uppercase tracking-wide text-muted">{t.tocHeading}</p>
             <ul class="mt-3 space-y-2">
+              {place && localNote && (
+                <li>
+                  <a href="#local-specifics" class="font-medium text-link transition hover:text-brand-700">
+                    {localTitle}
+                  </a>
+                </li>
+              )}
               {sections.map((s) => (
                 <li>
                   <a href={`#${s.anchor}`} class="text-muted transition hover:text-brand-700">
@@ -398,6 +428,13 @@ const schemaNodes = [
                   </a>
                 </li>
               ))}
+              {place && !localNote && (
+                <li>
+                  <a href="#local-specifics" class="text-muted transition hover:text-brand-700">
+                    {localTitle}
+                  </a>
+                </li>
+              )}
               {data.faq.length > 0 && (
                 <li>
                   <a href="#faq" class="text-muted transition hover:text-brand-700">

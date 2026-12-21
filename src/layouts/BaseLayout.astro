@@ -36,6 +36,8 @@ interface Props {
   schema?: SchemaNode[];
   /** ISO date the page first shipped (see getFirstPublished). */
   datePublished?: string;
+  /** Set false when the page marks a narrower `data-pagefind-body` itself. */
+  searchWholeMain?: boolean;
 }
 const {
   title,
@@ -49,6 +51,7 @@ const {
   citations = [],
   schema = [],
   datePublished: datePublishedProp,
+  searchWholeMain = true,
 } = Astro.props;
 const canonical = canonicalOverride ?? new URL(Astro.url.pathname, Astro.site).href;
 const siteName = 'Trasferirsi in Italia';
@@ -67,6 +70,11 @@ const siteName = 'Trasferirsi in Italia';
 // `max-image-preview:large` opt in; the video limit is stated for completeness
 // on a site that has no video, so a future embed does not silently inherit a
 // restriction nobody chose.
+// The site search indexes the same set a search engine would: pages that are
+// indexable and are their own canonical. A city page that consolidates into the
+// national guide would otherwise return the same text 78 times.
+const searchable = !noindex && !canonicalOverride;
+
 const robots =
   noindex || !SEARCH_INDEXING
     ? 'noindex, follow'
@@ -83,6 +91,14 @@ const headTitle = (title + brandSuffix).length <= 60 ? title + brandSuffix : tit
 
 const locale = getLocale(Astro.url);
 const t = ui[locale];
+
+// The language switch lands on this page's twin. Every route has one except
+// the 404, which falls back to the other locale's homepage.
+const ownPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const enOwnPath = locale === 'it' ? ownPath.replace(/^\/it(?=\/|$)/, '') || '/' : ownPath;
+const switchHref = /^\/404/.test(enOwnPath)
+  ? t.switchHref
+  : localizePath(enOwnPath, locale === 'en' ? 'it' : 'en');
 
 const ogImage = new URL(ogImagePath, Astro.site).href;
 const ogLocale = locale === 'it' ? 'it_IT' : 'en_US';
@@ -240,7 +256,7 @@ const homeHref = locale === 'en' ? '/' : '/it';
     }
 
     <meta property="og:type" content={ogType} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={title} data-pagefind-meta="title[content]" />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={siteName} />
@@ -287,7 +303,7 @@ const homeHref = locale === 'en' ? '/' : '/it';
             <a href={item.href} class="text-muted hover:text-ink">{item.label}</a>
           ))}
           <a
-            href={t.switchHref}
+            href={switchHref}
             class="rounded-full border border-line px-2 py-0.5 text-muted hover:border-brand-300 hover:text-brand-700"
             hreflang={locale === 'en' ? 'it' : 'en'}
           >
@@ -297,7 +313,7 @@ const homeHref = locale === 'en' ? '/' : '/it';
       </div>
     </header>
 
-    <main id="main" class="mx-auto w-full max-w-5xl flex-1 px-5 py-10">
+    <main id="main" class="mx-auto w-full max-w-5xl flex-1 px-5 py-10" data-pagefind-body={searchable && searchWholeMain ? '' : undefined} data-pagefind-weight={searchable && searchWholeMain ? '2' : undefined}>
       <slot />
     </main>
 

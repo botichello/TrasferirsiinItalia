@@ -34,6 +34,9 @@ interface Strings {
     stepLabel: (n: number) => string;
     lastVerified: string;
     reviewDue: string;
+    nextReview: string;
+    /** Bridges a place page's local section (shown first) to the national text. */
+    localLead: string;
     sources: string;
     sourcesIntro: string;
     checkedOn: string;
@@ -96,6 +99,8 @@ export const ui: Record<Locale, Strings> = {
       stepLabel: (n) => `Step ${n} · EU residency journey`,
       lastVerified: 'Last verified',
       reviewDue: 'Review due',
+      nextReview: 'Next review by',
+      localLead: 'Local details first. The national procedure they sit on follows below.',
       sources: 'Sources',
       sourcesIntro:
         'Primary, official sources this page is based on. Each was checked on the date shown.',
@@ -158,6 +163,8 @@ export const ui: Record<Locale, Strings> = {
       stepLabel: (n) => `Passo ${n} · Percorso di residenza UE`,
       lastVerified: 'Verificato il',
       reviewDue: 'Revisione dovuta',
+      nextReview: 'Prossima revisione entro il',
+      localLead: 'Prima i dettagli locali. Sotto trovi la procedura nazionale su cui si innestano.',
       sources: 'Fonti',
       sourcesIntro:
         'Le fonti ufficiali primarie su cui si basa questa pagina. Ciascuna è stata controllata nella data indicata.',

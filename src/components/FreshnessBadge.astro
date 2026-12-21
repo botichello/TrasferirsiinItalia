@@ -54,3 +54,11 @@ const overdue = new Date() > reviewBy;
     >
   </span>
 </div>
+{
+  !overdue && (
+    <span class="ml-2 inline-block text-sm text-muted">
+      {t.nextReview}
+      <time datetime={reviewBy.toISOString().slice(0, 10)}>{fmt(reviewBy)}</time>
+    </span>
+  )
+}

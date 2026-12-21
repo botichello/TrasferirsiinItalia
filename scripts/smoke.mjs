@@ -57,12 +57,67 @@ try {
   {
     console.log('search island');
     const page = await (await browser.newContext()).newPage();
+    // Results arrive asynchronously (the index loads on first use), so each
+    // query waits for the status line to stop saying idle/loading.
+    const settled = () =>
+      page.waitForFunction(
+        () => /\d|No results|Nessun/.test(document.querySelector('[data-search-status]')?.textContent ?? ''),
+        null,
+        { timeout: 10000 },
+      );
+    const run = async (q) => {
+      await page.fill('[data-search-input]', '');
+      await page.fill('[data-search-input]', q);
+      await page.waitForTimeout(400);
+      await settled();
+      return page.locator('[data-search-results] a').evaluateAll((as) =>
+        as.map((a) => ({ text: a.textContent, href: a.getAttribute('href') })),
+      );
+    };
     await page.goto(`${BASE}/search?q=Florence`, { waitUntil: 'networkidle' });
+    await settled();
     const first = await page.locator('[data-search-results] a').first().textContent();
     assert(first?.includes('Firenze'), 'exonym query "Florence" finds Firenze', `got: ${first}`);
-    await page.fill('[data-search-input]', 'sanita');
-    const n = await page.locator('[data-search-results] li').count();
-    assert(n > 0, 'accent-insensitive "sanita" returns results');
+    assert((await run('sanita')).length > 0, 'accent-insensitive "sanita" returns results');
+    // Full text, not titles: neither query shares a word with any page title.
+    const cost = await run('how much does it cost');
+    assert(cost.length > 0, 'full-text query "how much does it cost" returns results');
+    const insurance = await run('health insurance');
+    assert(
+      insurance[0]?.href === '/eu-citizens/residency/servizio-sanitario',
+      '"health insurance" ranks the national SSN guide first',
+      `got: ${insurance[0]?.href}`,
+    );
+    assert(
+      insurance.every((r) => !r.href.startsWith('/it')),
+      'English search returns no Italian pages',
+    );
+    await page.goto(`${BASE}/it/search?q=medico%20di%20base`, { waitUntil: 'networkidle' });
+    await settled();
+    const itHits = await page.locator('[data-search-results] a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    assert(itHits.length > 0 && itHits.every((h) => h.startsWith('/it')), 'Italian search returns only Italian pages');
+    await page.close();
+  }
+
+  // ---- language switch + local section -----------------------------------------
+  {
+    console.log('language switch and local section');
+    const page = await (await browser.newContext()).newPage();
+    const here = '/cities/trento/residency/iscrizione-anagrafica';
+    await page.goto(BASE + here, { waitUntil: 'domcontentloaded' });
+    const twin = await page.locator('header a[hreflang="it"]').getAttribute('href');
+    assert(twin === `/it${here}`, 'language switch lands on the same page in Italian', `got: ${twin}`);
+    const localFirst = await page.evaluate(() => {
+      const local = document.querySelector('#local-specifics');
+      const national = document.querySelector('article.prose');
+      return Boolean(
+        local && national && local.compareDocumentPosition(national) & Node.DOCUMENT_POSITION_FOLLOWING,
+      );
+    });
+    assert(localFirst, 'a verified local overlay comes before the national text');
+    await page.goto(`${BASE}/it/renting`, { waitUntil: 'domcontentloaded' });
+    const back = await page.locator('header a[hreflang="en"]').getAttribute('href');
+    assert(back === '/renting', 'language switch works from Italian back to English', `got: ${back}`);
     await page.close();
   }
 

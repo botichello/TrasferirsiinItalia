@@ -8,7 +8,7 @@
   "description": "Authoritative, dated, primary-source-cited reference for relocating to Italy. v1: the EU-citizen national residency journey.",
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run check:freshness && npm run check:figures && npm run check:theme && npm run check:twins && astro build && npm run check:seo && npm run check:journeys && npm run check:prose",
+    "build": "npm run check:freshness && npm run check:figures && npm run check:theme && npm run check:twins && astro build && pagefind --site dist && npm run check:seo && npm run check:journeys && npm run check:prose",
     "preview": "astro preview",
     "check:freshness": "node scripts/check-freshness.mjs",
     "check:figures": "node scripts/check-figures.mjs",
@@ -36,6 +36,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "axe-core": "^4.10.0",
+    "pagefind": "^1.6.0",
     "playwright-core": "^1.62.1",
     "tailwindcss": "^4.3.3"
   },

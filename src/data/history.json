@@ -439,6 +439,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "Deep-verify all 29 remaining comune anagrafe overlays against primary sources"
+  },
+  {
+   "verified": "2026-11-17",
+   "committed": "2026-11-17",
+   "subject": "Three dead citations: Messina's relaunched site, MIM's fees page, Campania (#57)"
   }
  ],
  "comune-notes/it/milano/iscrizione-anagrafica.md": [
@@ -530,6 +535,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "Deep-verify all 29 remaining comune anagrafe overlays against primary sources"
+  },
+  {
+   "verified": "2026-10-19",
+   "committed": "2026-10-19",
+   "subject": "Scheduled checks: two dead citations, and an archive refresh shipping to a dead branch (#55)"
   }
  ],
  "comune-notes/it/perugia/iscrizione-anagrafica.md": [
@@ -825,6 +835,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "Deep-verify all 29 remaining comune anagrafe overlays against primary sources"
+  },
+  {
+   "verified": "2026-11-17",
+   "committed": "2026-11-17",
+   "subject": "Three dead citations: Messina's relaunched site, MIM's fees page, Campania (#57)"
   }
  ],
  "comune-notes/milano/iscrizione-anagrafica.md": [
@@ -916,6 +931,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "Deep-verify all 29 remaining comune anagrafe overlays against primary sources"
+  },
+  {
+   "verified": "2026-10-19",
+   "committed": "2026-10-19",
+   "subject": "Scheduled checks: two dead citations, and an archive refresh shipping to a dead branch (#55)"
   }
  ],
  "comune-notes/perugia/iscrizione-anagrafica.md": [
@@ -1171,6 +1191,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "One page on bank accounts: /banking merged into step 5, re-verified, and redirected"
   }
  ],
  "guides/familiari-non-ue.md": [
@@ -1178,6 +1203,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "Driving licence and non-EU family guides re-verified: four omissions and two loose claims"
   }
  ],
  "guides/identita-digitale.md": [
@@ -1190,6 +1220,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "CIE guide: fix booking guidance — comune channel, not the national portal"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "SPID & CIE guide re-verified: SPID is not always free, and the CIE portal now takes registrations"
   }
  ],
  "guides/iscrizione-anagrafica.md": [
@@ -1231,6 +1266,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "One page on bank accounts: /banking merged into step 5, re-verified, and redirected"
   }
  ],
  "guides/it/familiari-non-ue.md": [
@@ -1238,6 +1278,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "Driving licence and non-EU family guides re-verified: four omissions and two loose claims"
   }
  ],
  "guides/it/identita-digitale.md": [
@@ -1250,6 +1295,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "CIE guide: fix booking guidance — comune channel, not the national portal"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "SPID & CIE guide re-verified: SPID is not always free, and the CIE portal now takes registrations"
   }
  ],
  "guides/it/iscrizione-anagrafica.md": [
@@ -1274,6 +1324,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "Driving licence and non-EU family guides re-verified: four omissions and two loose claims"
   }
  ],
  "guides/it/residenza-fiscale.md": [
@@ -1286,6 +1341,11 @@
    "verified": "2026-08-03",
    "committed": "2026-08-03",
    "subject": "Step 52: the IRPEF rate was wrong, and nothing could have caught it (#33)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "December state check: tax guide re-verified before the 2027 cutover, two CI reds cleared, citations back in the guide JSON-LD"
   }
  ],
  "guides/it/servizio-sanitario.md": [
@@ -1303,6 +1363,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "SSN: state the economically-inactive cost directly (2024 reform)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "SSN guide re-verified: two of its four sources were dead, and the contribution is not paid to the Treasury"
   }
  ],
  "guides/patente-di-guida.md": [
@@ -1310,6 +1375,11 @@
    "verified": "2026-07-10",
    "committed": "2026-07-10",
    "subject": "Items 1–4: link sweep, four new bilingual guides (steps 5–8), SEO gate, verification log (#3)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "Driving licence and non-EU family guides re-verified: four omissions and two loose claims"
   }
  ],
  "guides/residenza-fiscale.md": [
@@ -1322,6 +1392,11 @@
    "verified": "2026-08-03",
    "committed": "2026-08-03",
    "subject": "Step 52: the IRPEF rate was wrong, and nothing could have caught it (#33)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "December state check: tax guide re-verified before the 2027 cutover, two CI reds cleared, citations back in the guide JSON-LD"
   }
  ],
  "guides/servizio-sanitario.md": [
@@ -1339,6 +1414,11 @@
    "verified": "2026-07-02",
    "committed": "2026-07-02",
    "subject": "SSN: state the economically-inactive cost directly (2024 reform)"
+  },
+  {
+   "verified": "2026-12-21",
+   "committed": "2026-12-21",
+   "subject": "SSN guide re-verified: two of its four sources were dead, and the contribution is not paid to the Treasury"
   }
  ],
  "region-notes/abruzzo/servizio-sanitario.md": [

@@ -3,9 +3,16 @@
 An authoritative, dated, primary-source-cited reference for relocating to Italy —
 built so that both humans and AI assistants can trust and cite it.
 
-**v1 scope (locked):** the **EU/EEA-citizen national residency journey** —
-`codice fiscale → iscrizione anagrafica → SSN`. Non-EU and city/comune-specific
-content are deliberately deferred so the v1 slice can be kept genuinely accurate.
+**Scope (closed):** the core is the **eight-step residency journey for EU/EEA
+citizens** — `codice fiscale → anagrafe → SSN → digital identity → bank account →
+driving licence → tax residency → non-EU family` — with verified local overlays
+for 55 comuni (anagrafe) and all 20 regions (SSN), in English and Italian.
+Around it sit shorter orientation pages (non-EU visa routes, moving from the US,
+citizenship, renting, schools, driving on a non-EU licence, pets).
+
+No new topics are being added. Every page here carries a review obligation, and
+the review load is already the project's binding constraint; effort goes into
+keeping what exists correct. See *How content is verified* below.
 
 ## The core idea
 
@@ -42,7 +49,11 @@ not broad and stale. So the citability discipline is mechanical, not aspirationa
 
 - [Astro](https://astro.build) (static, zero-JS by default) + content collections
 - Tailwind CSS v4 (via `@tailwindcss/vite`)
-- One vanilla-JS island: the document checklist (localStorage-persisted)
+- Vanilla-JS islands only where a page needs one: the document checklist, the
+  start wizard, the SSN cost estimator and the search page
+- Full-text search by [Pagefind](https://pagefind.app): the index is built from
+  `dist/` after `astro build`, covers only self-canonical indexable pages, and is
+  split by language
 - Vercel Web Analytics (`@vercel/analytics`, ~3 kB inlined by BaseLayout) —
   cookieless and served first-party from `/_vercel/insights/`, so no
   third-party host is contacted and no consent banner is required
@@ -52,7 +63,7 @@ not broad and stale. So the citability discipline is mechanical, not aspirationa
 ```bash
 npm install
 npm run dev          # local dev server
-npm run build        # freshness/figures/theme → astro build → SEO/journey/prose gates
+npm run build        # freshness/figures/theme → astro build → search index → SEO/journey/prose gates
 npm run check:freshness   # the freshness gate on its own
 npm run check:figures     # statutory amounts/rates that stopped being true
 npm run check:theme       # literal colours with no dark-mode override
@@ -77,7 +88,7 @@ Guide pages live in `src/content/guides/*.md`. Required frontmatter:
 | `description`  | ≤200 chars; used for meta + structured data                    |
 | `step`         | position in the journey (1, 2, 3 …)                            |
 | `journey`      | currently always `eu-residency`                                |
-| `lastVerified` | date a human last confirmed the content against sources        |
+| `lastVerified` | date the content was last confirmed against its sources        |
 | `reviewBy`     | date the page is next due for review (must be after the above) |
 | `regionScope`  | `national` \| `regional` \| `comune`                           |
 | `sources`      | **≥1** primary source `{ title, url, accessed }`               |
@@ -105,15 +116,27 @@ the region) page, so near-duplicate pages aren't penalized.
 
 Cities and regions are curated in `src/data/cities.ts` and `src/data/regions.ts`.
 
-## ⚠️ Accuracy note
+## How content is verified
 
-The seed content is an **initial draft based on EU free-movement rules and the
-cited official sources**. Before launch, every procedural detail must be
-re-verified against the primary sources (Agenzia delle Entrate, Ministero
-dell'Interno, Ministero della Salute, the relevant comune/ASL, and Your Europe).
-Pages that depend on regional rules (notably SSN enrolment for economically
-inactive EU citizens) are flagged inline. This site is informational, not legal
-or tax advice.
+Verification is done with an AI assistant working under the maintainer's
+direction, to the playbook in `CONTRIBUTING.md`: fetch every cited official page,
+compare every amount, deadline, office and article number, correct the page, and
+only then move `lastVerified`. The public statement of this is `/how-we-verify`.
+
+What that method does not cover, stated on the site as well:
+
+- **Practice at the counter.** An office can ask for more than its website says.
+  Corrections from readers who have been through a procedure have fixed errors
+  that source-reading missed.
+- **Sources that block automated access** (`KNOWN_BOTWALL` in
+  `scripts/check-links.mjs`). A source's `accessed` date moves only when the page
+  was actually read.
+- **No professional review.** This is informational, not legal or tax advice.
+
+**Review cadence.** National guides: at most 6 months, and before a known legal
+change takes effect. Local overlays (comune and region notes): at most 12 months,
+staggered by region so they do not fall due together. Orientation pages: 6
+months. Cited links are checked weekly by CI.
 
 ## Internationalisation (i18n)
 
@@ -121,10 +144,10 @@ English is the default (unprefixed) locale; Italian is served under `/it/`
 (`astro.config.mjs` → `i18n`). Chrome strings live in `src/i18n/ui.ts`; guide
 content carries a `lang` field (Italian guides under `src/content/guides/it/`),
 and region/comune overlays carry `lang` too (Italian overlays under
-`it/<place>/`). The national journey, the trust/landing pages, and the major
-cities (Roma, Milano, Napoli, Torino, Firenze, Bologna) are fully Italian
-end-to-end; other localities fall back to honest Italian "national procedure"
-text. `hreflang` alternates are emitted on the bilingual pages.
+`it/<place>/`). Every guide, orientation page and overlay exists in both
+languages; cities without a verified overlay fall back to honest "national
+procedure" text in either language. The header language switch lands on the
+same page in the other language. `hreflang` alternates are emitted on the bilingual pages.
 
 ## Roadmap
 
@@ -158,23 +181,17 @@ text. `hreflang` alternates are emitted on the bilingual pages.
    guides apply to third-country residents. The full non-EU journey
    (visa-by-visa, renewals, long-term residence) is next.
 
-## Verifying content (network policy)
+10. ✅ Since 2026-07: verified overlays for 55 comuni; orientation pages for
+    seven non-EU routes, the United States, citizenship, renting, schools,
+    driving and pets; an SEO and hardening pass (single JSON-LD graph, CSP,
+    gate fault-injection tests); custom domain.
+11. ✅ 2026-12: scope closed. Local overlays moved to a staggered 12-month review
+    cycle; the bank-account orientation page merged into step 5; full-text
+    search; the verification method stated plainly on the site.
 
-A verification pass needs to reach the official Italian/EU sites. Earlier build
-sessions ran under a locked-down egress allowlist that blocked them (and
-`cdn.playwright.dev`, which disables the `/browse` skill), so content was drafted
-from `WebSearch` alone. In a session whose network policy allows those hosts the
-pass can be done for real — as of **2026-06-12**:
+## Verifying content
 
-- All cited source URLs were swept for link health. Dead citations (404/410, plus
-  one comune link that had started redirecting to a parked domain) were replaced
-  with their current official URLs, and the national guides were re-checked
-  against the live pages.
-- A handful of comune/ASL portals (e.g. Catania, Trieste, Reggio Emilia, Napoli,
-  and several regional health sites) sit behind anti-bot protection and return
-  403/503 to automated fetches while resolving normally in a real browser — they
-  are kept as valid sources.
-- Tooling note: the egress proxy re-signs TLS with a private CA that Node and
-  `curl` trust (so `WebFetch`/`curl` work) but Playwright's bundled Chromium does
-  not, so the `/browse` skill hits a certificate error in this environment;
-  verification used `curl` + `WebFetch`, with `WebSearch` as a fallback.
+Follow *Verifying / re-verifying a page* in `CONTRIBUTING.md`. A pass needs
+network access to the official Italian and EU sites; most answer a plain `curl`
+with a browser user agent, `normattiva.it` rate-limits and needs spaced
+requests, and the hosts in `KNOWN_BOTWALL` refuse automated clients altogether.

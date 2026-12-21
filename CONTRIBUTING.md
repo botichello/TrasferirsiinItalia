@@ -8,9 +8,12 @@ This file is the playbook for changing content without breaking trust.
 
 Every guide and every local overlay MUST carry:
 
-- `lastVerified` — the date a human last confirmed the content against its
-  sources (not the date you edited the file);
-- `reviewBy` — when it is next due (typically +6 months; must be later);
+- `lastVerified` — the date the content was last confirmed against its sources,
+  by the maintainer or by an AI assistant following the playbook below (not the
+  date you edited the file);
+- `reviewBy` — when it is next due (must be later): at most 6 months for
+  national guides and orientation pages, at most 12 months for comune and region
+  overlays, staggered by region so they never fall due on one day;
 - `sources` — **≥ 1 primary, official** source (`{title, url, accessed}`).
   Government/EU portals only; never blogs, forums, or news articles.
 
@@ -48,6 +51,11 @@ fails.
    silently delete every verification older than the clone's first commit. The
    script unions with the committed file, refuses to write a smaller log, and
    tells you when it kept events it could not derive.
+
+**Scope is closed.** Do not add a topic or a journey step: every page added is a
+page that must be re-verified on schedule, and that load is the project's
+binding constraint. Adding a verified overlay for a city already in
+`src/data/cities.ts` is in scope.
 
 ## Adding a city (comune overlay)
 
@@ -92,6 +100,12 @@ follow the same contract; the health authority is the regional element.
 | `test:smoke`        | broken JS islands, a11y + contrast in both themes, layout overflow at phone widths |
 | `check:journeys`    | orphan pages, locale asymmetries, dead ends — can a human get there? |
 | `test:gates`        | any gate rule that has stopped firing                            |
+
+**Search is built from the output, not maintained by hand.** `pagefind --site
+dist` runs after `astro build` and indexes whatever carries `data-pagefind-body`:
+`<main>` on self-canonical indexable pages, and only the local section on a city
+or region page, so twenty copies of the national text do not drown the guide
+that answers the question. A new page needs no index entry.
 
 Run `npm run test:smoke` locally after touching any island or layout
 (`CHROMIUM_PATH` selects the browser binary if Playwright's registry is empty).

@@ -6,8 +6,8 @@ metaDescription: "Come i residenti UE/SEE si iscrivono al SSN, ottengono la tess
 step: 3
 journey: eu-residency
 lang: it
-lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+lastVerified: 2026-12-21
+reviewBy: 2027-02-28
 regionScope: regional
 documents:
   - Passaporto o carta d'identità in corso di validità
@@ -15,18 +15,33 @@ documents:
   - L'attestazione di iscrizione anagrafica (prova della residenza registrata)
   - Prova della tua condizione (lavoro, o la base usata per l'iscrizione anagrafica)
 sources:
-  - title: 'Ministero della Salute — Iscrizione dei cittadini stranieri al SSN'
-    url: 'https://www.salute.gov.it/new/it/tema/iscrizione-al-ssn/iscrizione-dei-cittadini-stranieri-al-servizio-sanitario-nazionale-ssn/'
-    accessed: 2026-07-02
-  - title: 'Ministero del Lavoro (Integrazione Migranti) — aumento 2024 del contributo per l''iscrizione volontaria al SSN'
+  - title: 'Ministero della Salute — Assistenza ai cittadini dei Paesi extra UE in Italia: iscrizione obbligatoria e volontaria al SSN (anno solare, F24)'
+    url: 'https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/assistenza-ai-cittadini-dei-paesi-extra-ue-italia/'
+    accessed: 2026-12-21
+  - title: "Ministero del Lavoro (Integrazione Migranti) — aumento 2024 del contributo per l'iscrizione volontaria al SSN"
     url: 'https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3457/DDl-Bilancio-aumenta-il-contributo-per-liscrizione-volontaria-al-SSN'
-    accessed: 2026-07-02
-  - title: 'Ministero della Salute — Modalità per calcolare il contributo volontario (PDF)'
-    url: 'https://www.salute.gov.it/imgs/C_17_pagineAree_2522_listaFile_itemName_0_file.pdf'
-    accessed: 2026-07-03
+    accessed: 2026-12-21
+  - title: "Normattiva — D.Lgs. 286/1998 (Testo unico immigrazione), art. 34: contributo minimo per l'iscrizione volontaria al SSN (testo vigente)"
+    url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art34!vig='
+    accessed: 2026-12-21
+  - title: 'Legge 30 dicembre 2023, n. 213 (Legge di Bilancio 2024), art. 1, commi 240-241: nuovi minimi, versamento con F24 alla Regione (Ministero della Salute, Trovanorme)'
+    url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=98173&articolo=3'
+    accessed: 2026-12-21
+  - title: "Conferenza Stato-Regioni — Accordo 20 dicembre 2012 sull'assistenza sanitaria alla popolazione straniera: sezione 2 sui cittadini comunitari, aliquote del contributo del D.M. 8 ottobre 1986 (Ministero della Salute, Trovanorme)"
+    url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=45177&completo=true'
+    accessed: 2026-12-21
+  - title: "ASL Roma 1 — Assistenza sanitaria ai cittadini comunitari: iscrizione volontaria, aliquote e soglie di reddito del contributo applicate da un'azienda sanitaria"
+    url: 'https://www.aslroma1.it/assistenza-sanitaria-ai-cittadini-comunitari'
+    accessed: 2026-12-21
+  - title: "Ministero della Salute — Cittadini dell'UE, SEE e Svizzera in possesso di attestato di diritto (modello S1 e simili)"
+    url: 'https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/cittadini-dellue-see-e-svizzera-possesso-di-attestato-di/'
+    accessed: 2026-12-21
   - title: "Your Europe — Assistenza sanitaria quando si vive all'estero"
     url: 'https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_it.htm'
-    accessed: 2026-07-21
+    accessed: 2026-12-21
+  - title: 'Agenzia delle Entrate — Tessera sanitaria: cosa contiene'
+    url: 'https://www.agenziaentrate.gov.it/portale/cosa-contiene'
+    accessed: 2026-12-21
 faq:
   - q: Dove mi iscrivo?
     a: Presso la tua ASL (Azienda Sanitaria Locale) di riferimento, l'autorità sanitaria della zona in cui sei residente.
@@ -77,13 +92,16 @@ comunque iscriverti in modo *volontario* — ma dalla **Legge di Bilancio 2024**
 volutamente costosa e, negli aspetti chiave, uniforme in tutta Italia:
 
 - **Minimo 2.000 € l'anno** per la categoria economicamente non attivi / residenza
-  elettiva. È proporzionale al reddito (7,5% fino a 20.658,28 €, poi 4% oltre) ma
-  **mai sotto i 2.000 €**. Gli studenti iscritti pagano **700 €** forfettari.
+  elettiva. Si calcola sul reddito complessivo dell'anno precedente, prodotto in
+  Italia e all'estero: 7,5% fino a 20.658,28 €, più il 4% sulla parte eccedente,
+  conteggiata solo fino a 51.645,69 €. Non scende **mai sotto i 2.000 €**. Gli
+  studenti iscritti pagano **700 €** forfettari.
 - **Vale per l'anno solare e non è frazionabile.** Paghi l'intero importo qualunque
   sia la data di iscrizione e **scade il 31 dicembre** — rinnovi e paghi di nuovo ogni
   gennaio. Non esistono frazioni d'anno né decorrenza retroattiva: iscriversi a luglio,
   per esempio, costa comunque l'intero anno.
-- Si versa con modello **F24** all'erario, poi si registra l'iscrizione in ASL.
+- Si versa solo con modello **F24**, a favore della Regione in cui chiedi
+  l'iscrizione. Poi porti la ricevuta alla tua ASL.
 
 A 2.000 €+/anno spesso costa più di un'assicurazione sanitaria privata, quindi molti
 cittadini UE non attivi confrontano le due opzioni. L'autorità sanitaria è

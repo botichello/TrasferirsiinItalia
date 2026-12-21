@@ -5,8 +5,8 @@ description: How EU/EEA residents enrol in Italy's national health service (Serv
 metaDescription: "How EU/EEA residents enrol in Italy's health service (SSN), get a tessera sanitaria, and choose a family doctor."
 step: 3
 journey: eu-residency
-lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+lastVerified: 2026-12-21
+reviewBy: 2027-02-28
 regionScope: regional
 documents:
   - Valid passport or national ID card
@@ -14,18 +14,33 @@ documents:
   - Your attestazione di iscrizione anagrafica (proof of registered residency)
   - Proof of your status (employment, or the basis used to register residency)
 sources:
-  - title: 'Ministero della Salute — Enrolment of foreign citizens in the SSN'
-    url: 'https://www.salute.gov.it/new/it/tema/iscrizione-al-ssn/iscrizione-dei-cittadini-stranieri-al-servizio-sanitario-nazionale-ssn/'
-    accessed: 2026-07-02
+  - title: 'Ministero della Salute — Healthcare for non-EU citizens in Italy: compulsory and voluntary SSN enrolment (calendar-year rule, F24)'
+    url: 'https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/assistenza-ai-cittadini-dei-paesi-extra-ue-italia/'
+    accessed: 2026-12-21
   - title: 'Ministero del Lavoro (Integrazione Migranti) — 2024 rise in the voluntary SSN contribution'
     url: 'https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3457/DDl-Bilancio-aumenta-il-contributo-per-liscrizione-volontaria-al-SSN'
-    accessed: 2026-07-02
-  - title: 'Ministero della Salute — How the voluntary contribution is calculated (PDF)'
-    url: 'https://www.salute.gov.it/imgs/C_17_pagineAree_2522_listaFile_itemName_0_file.pdf'
-    accessed: 2026-07-03
+    accessed: 2026-12-21
+  - title: 'Normattiva — D.Lgs. 286/1998 (Immigration Act), art. 34: minimum contribution for voluntary SSN enrolment (text in force)'
+    url: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art34!vig='
+    accessed: 2026-12-21
+  - title: 'Legge 30 dicembre 2023, n. 213 (2024 Budget Law), art. 1, paragraphs 240–241: new minimums, payment by F24 to the region (Ministero della Salute, Trovanorme)'
+    url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=98173&articolo=3'
+    accessed: 2026-12-21
+  - title: 'Conferenza Stato-Regioni — Accordo 20 dicembre 2012 on healthcare for foreign residents: section 2 on EU citizens, contribution rates of D.M. 8 October 1986 (Ministero della Salute, Trovanorme)'
+    url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=45177&completo=true'
+    accessed: 2026-12-21
+  - title: 'ASL Roma 1 — Healthcare for EU citizens: voluntary enrolment, contribution rates and income thresholds as applied by a local health authority'
+    url: 'https://www.aslroma1.it/assistenza-sanitaria-ai-cittadini-comunitari'
+    accessed: 2026-12-21
+  - title: 'Ministero della Salute — EU, EEA and Swiss citizens holding an entitlement certificate (form S1 and similar)'
+    url: 'https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/cittadini-dellue-see-e-svizzera-possesso-di-attestato-di/'
+    accessed: 2026-12-21
   - title: 'Your Europe — Healthcare when living abroad'
     url: 'https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_en.htm'
-    accessed: 2026-07-21
+    accessed: 2026-12-21
+  - title: 'Agenzia delle Entrate — Tessera sanitaria: what the card shows'
+    url: 'https://www.agenziaentrate.gov.it/portale/cosa-contiene'
+    accessed: 2026-12-21
 faq:
   - q: Where do I enrol?
     a: At your local ASL (Azienda Sanitaria Locale), the health authority for the area where you are registered as resident.
@@ -75,13 +90,15 @@ you can still enrol *voluntarily* — but since the **2024 Budget Law** this is
 deliberately costly and, in the key respects, uniform nationwide:
 
 - **Minimum €2,000 per year** for the economically-inactive / elective-residence
-  category. It is income-scaled (7.5% up to €20,658.28, then 4% above) but **never
-  below €2,000**. Enrolled students pay a flat **€700**.
+  category. It is scaled to your previous year's total income, Italian and foreign:
+  7.5% up to €20,658.28, plus 4% on the part above that, counted only up to
+  €51,645.69. It is **never below €2,000**. Enrolled students pay a flat **€700**.
 - **It covers the calendar year and is not pro-rated.** You pay the full amount
   whenever you enrol, and it **expires on 31 December** — you renew and pay again
   each January. There is no partial-year or back-dated option, so enrolling in, say,
   July still costs the full year.
-- Paid to the tax authorities on an **F24** form, then registered at your ASL.
+- Paid only with an **F24** form, in favour of the region where you enrol. You
+  then take the receipt to your ASL.
 
 At €2,000+/year this often costs more than private sickness insurance, so many
 economically-inactive EU residents weigh the two. The health authority is

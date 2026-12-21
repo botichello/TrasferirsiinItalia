@@ -498,7 +498,7 @@ const freshnessCases = [
   {
     name: 'registered page loses its disclaimer',
     expect: 'missing the disclaimer sentinel',
-    break: (d) => patch(d, PAGE, 'orientation, not\n      legal or financial advice', 'no disclaimer here'),
+    break: (d) => patch(d, PAGE, 'orientation,\n      not legal advice', 'no disclaimer here'),
   },
   {
     name: 'source-country note points at a module that does not exist',
@@ -743,7 +743,7 @@ const twinCases = [
   {
     name: 'a cited article number drifts between the two languages',
     expect: 'article stated in one language and not the other',
-    break: (d) => patch(d, IT_ORIENT, 'art. 126-noviesdecies', 'art. 126-decies'),
+    break: (d) => patch(d, IT_ORIENT, 'L. 392/1978, art. 11', 'L. 392/1978, art. 12'),
   },
   {
     name: 'an Italian twin goes missing',

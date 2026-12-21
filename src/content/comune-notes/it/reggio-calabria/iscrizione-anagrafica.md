@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Reggio Calabria
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-06-22
 sources:
   - title: 'Comune di Reggio Calabria — Trasferimento di residenza nel comune di Reggio Calabria'
     url: 'https://servizidemografici.reggiocal.it/Contenuto.aspx?id_contenuto=33'

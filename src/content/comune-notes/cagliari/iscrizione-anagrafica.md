@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Cagliari
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: 'Comune di Cagliari — Dichiarazione di residenza e cambio di abitazione'
     url: 'https://www.comune.cagliari.it/portale/page/it/dichiarazione_di_residenza_it_1?contentId=DOC16266'

@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Napoli
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Napoli — Cambi di residenza'
     url: 'https://www.comune.napoli.it/servizio/cambi-di-residenza/'

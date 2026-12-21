@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Salerno
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Salerno — Cambio di residenza'
     url: 'https://www.comune.salerno.it/servizi/cambio-di-residenza'

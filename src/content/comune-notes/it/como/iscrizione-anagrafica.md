@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Como
 lastVerified: 2026-07-10
-reviewBy: 2027-01-10
+reviewBy: 2027-04-10
 sources:
   - title: 'Comune di Como — Trasferimento di residenza a Como per italiani, comunitari ed extracomunitari'
     url: 'https://www.comune.como.it/servizi/Trasferimento-di-residenza-a-Como-per-italiani-comunitari-ed-extracomunitari/'

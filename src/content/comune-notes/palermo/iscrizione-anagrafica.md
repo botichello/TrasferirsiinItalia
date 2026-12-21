@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Palermo
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-06-02
 sources:
   - title: 'Città di Palermo — Iscrizione anagrafica per cittadini europei'
     url: 'https://www.comune.palermo.it/servizio/iscrizione-anagrafica-per-cittadini-europei/'

@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Genova
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Genova — Cambio di residenza cittadini comunitari'
     url: 'https://www.comune.genova.it/servizi/anagrafe-e-stato-civile/cambio-di-residenza-cittadini-comunitari'

@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Rimini
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'Comune di Rimini — Richiedere il cambio di residenza'
     url: 'https://www.comune.rimini.it/servizi/anagrafe-e-stato-civile/richiedere-il-cambio-di-residenza'

@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Cosenza
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-06-22
 sources:
   - title: 'Comune di Cosenza — Settore 2, Servizi Demografici'
     url: 'https://www.comune.cosenza.it/it/struttura/settore-2-servizi-demografici-elettorale-protocollo-generale-archivio-albo-pretorio-on-line-notifiche-urp'

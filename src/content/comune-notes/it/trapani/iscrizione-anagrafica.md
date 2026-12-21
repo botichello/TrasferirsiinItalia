@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Trapani
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-06-22
 sources:
   - title: 'Comune di Trapani — Cambio di residenza (servizio)'
     url: 'https://comune.trapani.it/servizio/cambio-di-residenza/'

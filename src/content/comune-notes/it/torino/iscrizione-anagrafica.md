@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Torino
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Città di Torino — Anagrafe'
     url: 'https://www.comune.torino.it/argomenti/anagrafe-servizi-demografici/anagrafe'

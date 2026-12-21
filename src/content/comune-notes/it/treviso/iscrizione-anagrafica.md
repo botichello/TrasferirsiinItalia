@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Treviso
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Treviso — Anagrafe'
     url: 'https://www.comune.treviso.it/home/dettaglio/amministrazione-info/anagrafe'

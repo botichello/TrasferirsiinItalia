@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Taranto
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-04-22
 sources:
   - title: 'Comune di Taranto — Dichiarazione di cambio abitazione o residenza (Sportello Telematico)'
     url: 'https://sportellotelematico.comune.taranto.it/procedure:s_italia:cambio.abitazione.residenza;dichiarazione'

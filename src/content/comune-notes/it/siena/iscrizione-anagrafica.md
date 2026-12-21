@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Siena
 lastVerified: 2026-07-10
-reviewBy: 2027-01-10
+reviewBy: 2027-07-10
 sources:
   - title: 'Comune di Siena — Cambio di residenza e abitazione'
     url: 'https://www.comune.siena.it/servizi/cambio-di-residenza-e-abitazione'

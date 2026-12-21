@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Pescara
 lastVerified: 2026-07-21
-reviewBy: 2027-01-21
+reviewBy: 2027-04-21
 sources:
   - title: 'Comune di Pescara — Cambiare residenza (Sportello Telematico)'
     url: 'https://sportellotelematico.comune.pescara.it/action:s_italia:cambio.abitazione.residenza;residenza'

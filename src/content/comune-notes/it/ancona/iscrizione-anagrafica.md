@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza ad Ancona
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: 'Comune di Ancona — Anagrafe'
     url: 'https://www.comune.ancona.it/it/unita_organizzative/anagrafe'

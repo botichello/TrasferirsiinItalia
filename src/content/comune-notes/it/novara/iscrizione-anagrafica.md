@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Novara
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-07-22
 sources:
   - title: 'Comune di Novara — Cambio di indirizzo o di residenza'
     url: 'https://www.comune.novara.it/servizi/cambio-indirizzo-residenza'

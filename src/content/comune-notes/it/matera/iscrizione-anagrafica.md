@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Matera
 lastVerified: 2026-07-10
-reviewBy: 2027-01-10
+reviewBy: 2027-05-10
 sources:
   - title: 'Comune di Matera — Cambio di residenza/abitazione'
     url: 'https://comune.matera.it/servizio/cambio-di-residenza-abitazione/'

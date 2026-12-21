@@ -4,7 +4,7 @@ guide: servizio-sanitario
 lang: it
 title: Iscrizione al SSN in Trentino-Alto Adige
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'ASUIT — Azienda Sanitaria Universitaria Integrata del Trentino'
     url: 'https://www.asuit.tn.it/'

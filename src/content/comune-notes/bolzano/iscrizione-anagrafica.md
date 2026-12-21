@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Bolzano
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'Comune di Bolzano — Come ottenere la residenza o un cambio di indirizzo'
     url: 'https://www.comune.bolzano.bz.it/Servizi/Come-ottenere-la-residenza-o-un-cambio-di-indirizzo'

@@ -4,7 +4,7 @@ guide: servizio-sanitario
 lang: it
 title: Iscrizione al SSN nelle Marche
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: 'Regione Marche — Salute'
     url: 'https://www.regione.marche.it/Regione-Utile/Salute'
@@ -27,5 +27,5 @@ indirizzo di residenza (ad Ancona, l'AST Ancona).
   dal 2024 costa un **minimo nazionale di 2.000 € l'anno** (studenti 700 €), dovuto
   per l'intero anno solare a prescindere dalla data di iscrizione e con scadenza al
   31 dicembre. Questo minimo è uguale in tutte le regioni (vedi la sezione sui costi
-  qui sopra); conferma i passaggi dell'iscrizione con la tua autorità sanitaria
+  di questa guida); conferma i passaggi dell'iscrizione con la tua autorità sanitaria
   locale.

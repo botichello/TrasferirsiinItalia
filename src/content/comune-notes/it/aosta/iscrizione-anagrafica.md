@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza ad Aosta
 lastVerified: 2026-07-11
-reviewBy: 2027-01-11
+reviewBy: 2027-06-11
 sources:
   - title: 'Comune di Aosta — Cittadini Comunitari (attestazione di iscrizione anagrafica)'
     url: 'https://www.comune.aosta.it/it/servizi/cittadini-comunitari'

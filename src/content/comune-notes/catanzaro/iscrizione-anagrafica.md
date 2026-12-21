@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Catanzaro
 lastVerified: 2026-07-11
-reviewBy: 2027-01-11
+reviewBy: 2027-06-11
 sources:
   - title: "Comune di Catanzaro — Iscrizione anagrafica dall'estero di cittadini stranieri"
     url: 'https://www.comune.catanzaro.it/servizio/iscrizione-anagrafica/'

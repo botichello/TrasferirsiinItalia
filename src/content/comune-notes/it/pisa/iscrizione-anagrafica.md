@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Pisa
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Pisa — Variazioni di residenza'
     url: 'https://www.comune.pisa.it/Servizi/Variazioni-di-residenza'

@@ -4,7 +4,7 @@ guide: servizio-sanitario
 lang: it
 title: Iscrizione al SSN in Lombardia
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'ATS Milano — Iscrizione al SSR e tessera sanitaria'
     url: 'https://www.ats-milano.it/ats/carta-servizi/guida-servizi/assistenza-socio-sanitaria/iscrizione-ssr'
@@ -28,5 +28,5 @@ di Milano).
   dal 2024 costa un **minimo nazionale di 2.000 € l'anno** (studenti 700 €), dovuto
   per l'intero anno solare a prescindere dalla data di iscrizione e con scadenza al
   31 dicembre. Questo minimo è uguale in tutte le regioni (vedi la sezione sui costi
-  qui sopra); conferma i passaggi dell'iscrizione con la tua autorità sanitaria
+  di questa guida); conferma i passaggi dell'iscrizione con la tua autorità sanitaria
   locale.

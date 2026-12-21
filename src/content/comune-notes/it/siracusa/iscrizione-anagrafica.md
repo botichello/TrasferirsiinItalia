@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Siracusa
 lastVerified: 2026-07-21
-reviewBy: 2027-01-21
+reviewBy: 2027-06-21
 sources:
   - title: 'Comune di Siracusa — Cambio di residenza con ANPR'
     url: 'https://www.comune.siracusa.it/servizio/cambio-di-residenza'

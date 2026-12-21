@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Trieste
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: 'Comune di Trieste — Anagrafe: iscrizione per residenza'
     url: 'https://www.comune.trieste.it/it/servizi-227101/anagrafe-iscrizione-per-residenza-210458'

@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Verona
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Comune di Verona — Dichiarazione di residenza / Cambio abitazione'
     url: 'https://www.comune.verona.it/Servizi/Dichiarazione-di-residenza-Cambio-abitazione'

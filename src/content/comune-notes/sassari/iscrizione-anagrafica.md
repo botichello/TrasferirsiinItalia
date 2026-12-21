@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Sassari
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-05-22
 sources:
   - title: 'Comune di Sassari — Cambio di residenza'
     url: 'https://www.comune.sassari.it/it/servizi/servizio/Cambio-di-residenza/'

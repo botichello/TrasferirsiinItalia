@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Livorno
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Città di Livorno — Ufficio Anagrafe e Notifiche'
     url: 'https://www.comune.livorno.it/it/unita_organizzative/ufficio-anagrafe-e-notifiche'

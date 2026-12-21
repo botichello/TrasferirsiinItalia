@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Potenza
 lastVerified: 2026-07-11
-reviewBy: 2027-01-11
+reviewBy: 2027-05-11
 sources:
   - title: 'Comune di Potenza — Cambio di residenza (Servizi demografici)'
     url: 'https://www.comune.potenza.it/?page_id=21494'

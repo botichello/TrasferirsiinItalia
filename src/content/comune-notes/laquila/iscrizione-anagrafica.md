@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: "Registering residency in L'Aquila"
 lastVerified: 2026-07-11
-reviewBy: 2027-01-11
+reviewBy: 2027-04-11
 sources:
   - title: "Portale Trasparenza Comune dell'Aquila — Ufficio Anagrafe"
     url: 'https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_-1_1802_25_1.html'

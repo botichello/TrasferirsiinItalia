@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Campobasso
 lastVerified: 2026-07-11
-reviewBy: 2027-01-11
+reviewBy: 2027-06-11
 sources:
   - title: 'Comune di Campobasso — Cambio di residenza'
     url: 'https://www.comune.campobasso.it/sito/servizio/206579-cambio-di-residenza'

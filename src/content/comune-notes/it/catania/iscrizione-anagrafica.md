@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Catania
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-06-02
 sources:
   - title: 'Comune di Catania — Servizi Demografici, Anagrafe'
     url: 'https://www.comune.catania.it/il-comune/uffici/anagrafe/'

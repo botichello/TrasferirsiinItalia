@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Padova
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: "Comune di Padova — Iscrizione anagrafica cittadini UE (dall'estero)"
     url: 'https://www.comune.padova.it/servizi/anagrafe-e-stato-civile/cittadine-e-cittadini-dellunione-europea-italia-iscrizione'

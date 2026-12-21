@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Reggio Emilia
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'Comune di Reggio Emilia — Anagrafe, Ufficio Residenze'
     url: 'https://www.comune.reggioemilia.it/amministrazione/uffici/anagrafe-ufficio-residenze'

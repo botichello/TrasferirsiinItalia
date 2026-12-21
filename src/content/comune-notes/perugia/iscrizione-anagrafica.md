@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Perugia
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: "Comune di Perugia — Attestazione di iscrizione anagrafica e soggiorno permanente (cittadini UE)"
     url: 'https://www.comune.perugia.it/servizio/attestazione-di-iscrizione-anagrafica-e-soggiorno-permanente-cittadini-dellunione-europea/'

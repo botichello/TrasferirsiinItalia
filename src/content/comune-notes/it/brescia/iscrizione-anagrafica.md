@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Brescia
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: "Comune di Brescia — Iscrizione anagrafica (da altro comune o dall'estero)"
     url: 'https://www.comune.brescia.it/it/servizi/dichiarazione-di-residenza'

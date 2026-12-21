@@ -3,7 +3,7 @@ city: roma
 guide: iscrizione-anagrafica
 title: Registering residency in Roma
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-06-02
 sources:
   - title: 'Roma Capitale — Iscrizione anagrafica cittadini comunitari'
     url: 'https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF33606'

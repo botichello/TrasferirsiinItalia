@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza alla Spezia
 lastVerified: 2026-07-21
-reviewBy: 2027-01-21
+reviewBy: 2027-07-21
 sources:
   - title: 'Comune della Spezia — Iscrizione anagrafica per cittadini europei'
     url: 'https://www.comune.laspezia.it/servizi/anagrafe-e-stato-civile/copy3_of_certificati-anagrafici'

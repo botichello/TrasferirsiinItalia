@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Vicenza
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-07-02
 sources:
   - title: 'Città di Vicenza — Cambio di residenza cittadini UE'
     url: 'https://www.comune.vicenza.it/Servizi/Cambio-di-residenza-cittadini-UE'

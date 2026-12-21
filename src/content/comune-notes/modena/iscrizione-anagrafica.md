@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Modena
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'Comune di Modena — Ufficio Anagrafe'
     url: 'https://www.comune.modena.it/amministrazione/uffici/ufficio-anagrafe'

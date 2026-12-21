@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Udine
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-05-02
 sources:
   - title: 'Comune di Udine — Unità Operativa Anagrafe'
     url: 'https://www.comune.udine.it/Amministrazione/Uffici/Unita-Operativa-Anagrafe'

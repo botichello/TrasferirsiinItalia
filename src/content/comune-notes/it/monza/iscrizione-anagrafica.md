@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Monza
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: 'Comune di Monza — Cambio residenza/indirizzo'
     url: 'https://www.comune.monza.it/it/servizi/cambio-residenza-indirizzo'

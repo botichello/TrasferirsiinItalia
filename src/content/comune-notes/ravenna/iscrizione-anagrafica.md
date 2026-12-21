@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Ravenna
 lastVerified: 2026-07-21
-reviewBy: 2027-01-21
+reviewBy: 2027-04-21
 sources:
   - title: 'Comune di Ravenna — Nuova iscrizione in Anagrafe'
     url: 'https://comune.ravenna.it/servizi/anagrafe-e-stato-civile/nuova-iscrizione-in-anagrafe'

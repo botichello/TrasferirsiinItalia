@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: en
 title: Registering residency in Caserta
 lastVerified: 2026-07-22
-reviewBy: 2027-01-22
+reviewBy: 2027-07-22
 sources:
   - title: 'Comune di Caserta — Ufficio Anagrafe: accessi e prenotazioni'
     url: 'https://www.comune.caserta.it/pagina161442_ufficio-anagrafe-accessi-e-prenotazioni.html'

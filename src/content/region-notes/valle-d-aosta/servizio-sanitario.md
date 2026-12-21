@@ -3,7 +3,7 @@ region: valle-d-aosta
 guide: servizio-sanitario
 title: SSN enrolment in Valle d'Aosta
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-06-02
 sources:
   - title: "Azienda USL della Valle d'Aosta"
     url: 'https://www.ausl.vda.it/'
@@ -24,5 +24,5 @@ of the region (capoluogo: Aosta).
 - **Economically inactive EU citizens:** enrolment here is *voluntary* — and since
   2024 it costs a **national minimum of €2,000 per year** (students €700), charged
   for the whole calendar year regardless of when you enrol and expiring on 31
-  December. That floor is the same in every region (see the cost section above);
+  December. That floor is the same in every region (see this guide's cost section);
   confirm the enrolment steps with your local health authority.

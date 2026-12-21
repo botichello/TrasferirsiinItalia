@@ -4,7 +4,7 @@ guide: iscrizione-anagrafica
 lang: it
 title: Registrare la residenza a Trento
 lastVerified: 2026-07-02
-reviewBy: 2027-01-02
+reviewBy: 2027-04-02
 sources:
   - title: "Comune di Trento — Cambio di residenza cittadini dell'Unione Europea"
     url: 'https://www.comune.trento.it/Servizi/Cambio-di-residenza-cittadini-stranieri-dell-Unione-Europea'

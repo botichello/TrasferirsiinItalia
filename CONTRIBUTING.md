@@ -96,6 +96,48 @@ follow the same contract; the health authority is the regional element.
 Run `npm run test:smoke` locally after touching any island or layout
 (`CHROMIUM_PATH` selects the browser binary if Playwright's registry is empty).
 
+### Second-network link check
+
+`check:links` runs weekly on GitHub's runners, and a number of Italian
+public hosts answer that network with a 403 or a timeout whatever the page's
+state. Those citations are filed as "expected" or "could not verify", which
+also means a dead one is invisible: in November 2026 the Regione Campania
+health page had been a 404 for weeks, and only a run from another network
+noticed.
+
+Every run prints `Bot-protected hosts: N of M citation(s) read from this
+network`. On 2026-12-21 the two networks compared like this:
+
+| network | bot-walled read | unread citations |
+| --- | --- | --- |
+| GitHub runners | 24 of 42 | 30 |
+| Claude cloud session | 27 of 42 | 32 |
+| both together | — | 21 |
+
+The blind spots differ, so a run from the other network covers about ten
+more citations each way. The 21 that neither network reads are behind walls
+that block datacenter traffic of every kind: Napoli, Catania, Potenza,
+Siracusa, Modena, Rimini, L'Aquila, the Basilicata, Molise, Puglia and Abruzzo
+(ASL1) health services, and Regione Marche. Only an ordinary home connection
+reaches them. So once a month, run the same check from a laptop on a home
+connection, which is the second network that matters:
+
+    LINKS_STRICT=1 npm run check:links
+
+A dead citation found this way is fixed like any other.
+
+Two things that look like answers and are not:
+
+- **The Wayback Machine as a second network.** Its index lags by months, and
+  it had no post-death reading for any of the four citations that died in
+  autumn 2026. Anonymous Save Page Now requests are refused, even for live
+  pages.
+- **EUR-Lex's own answer.** EUR-Lex returns an empty 202 to automated
+  traffic for every URL, real or invented, and a 202 used to count as ok. A
+  202 no longer passes. EUR-Lex citations are checked by their CELEX number
+  at the EU Publications Office (`scripts/lib/eurlex.mjs`), which returns
+  404 for an act that does not exist.
+
 `check:journeys` walks the site the way a reader does — links inside `<main>`
 only, ignoring the header and footer chrome that would make everything
 trivially reachable — and asserts every page is reachable from **its own

@@ -29,6 +29,7 @@
  */
 import { collectCitedUrls } from './lib/cited-urls.mjs';
 import { MISSING_INTERMEDIATE, missingIntermediates, getWithCa } from './lib/tls-chain.mjs';
+import { celexOf, verifyCelex } from './lib/eurlex.mjs';
 
 const STRICT = process.env.LINKS_STRICT === '1';
 
@@ -78,11 +79,10 @@ const KNOWN_BOTWALL = new Set([
   'comune.siracusa.it',
   'servizidemografici.reggiocal.it',
   // EUR-Lex answers datacenter traffic with an AWS WAF challenge (HTTP 202,
-  // empty body) for every URL, valid or not — so this checker cannot tell a
-  // good citation from a typo here. Each cited CELEX number is instead verified
-  // against the EU Publications Office (publications.europa.eu/resource/celex/
-  // <CELEX>, which 200s for a real identifier and 404s for a bogus one) and the
-  // human-readable EUR-Lex URL is built from the verified identifier.
+  // empty body) for every URL, valid or not. Citations that carry a CELEX or
+  // ELI identifier are never fetched from it: their identifier is checked
+  // against the EU Publications Office instead (scripts/lib/eurlex.mjs). This
+  // entry covers any EUR-Lex link without one.
   'eur-lex.europa.eu',
 ]);
 
@@ -206,7 +206,10 @@ function classify(url, r) {
   if (s === 404 || s === 410) return { level: 'error', cat: 'dead', msg: `HTTP ${s} — dead` };
 
   if (s >= 200 && s < 300) {
-    if (r.challenge) {
+    // 202 Accepted with nothing in it is a WAF's "come back later", not the
+    // page: EUR-Lex answered every citation this way and each one counted as
+    // ok. No cited page legitimately answers 202.
+    if (r.challenge || s === 202) {
       return KNOWN_BOTWALL.has(cited)
         ? { level: 'info', cat: 'botwall', msg: 'HTTP 200 but the body is a bot-challenge — known bot-protected host (expected)' }
         : { level: 'warn', cat: 'unverifiable', msg: 'HTTP 200 but the body is a bot-challenge, not the page — could not verify' };
@@ -256,7 +259,14 @@ console.log(
 );
 
 // --- check + classify ----------------------------------------------------
-const results = await pool(urls, CONCURRENCY, async (url) => ({ url, ...classify(url, await check(url)) }));
+const results = await pool(urls, CONCURRENCY, async (url) => {
+  const celex = host(url) === 'eur-lex.europa.eu' ? celexOf(url) : null;
+  const r = celex ? await verifyCelex(url, celex, { timeoutMs: TIMEOUT_MS, attempts: ATTEMPTS }) : await check(url);
+  const c = classify(url, r);
+  if (celex && c.level === 'ok') c.msg = `ok — CELEX ${celex} resolves at the Publications Office`;
+  if (celex && c.cat === 'dead') c.msg = `CELEX ${celex} does not exist (Publications Office 404) — dead`;
+  return { url, ...c, viaCelex: r.viaCelex };
+});
 
 const by = (cat) => results.filter((r) => r.cat === cat);
 const errors = results.filter((r) => r.level === 'error');
@@ -300,6 +310,19 @@ if (repairedHosts.length) {
       `certificate's own issuer URL, as browsers do: ${repairedHosts.join(', ')}\n`,
   );
 }
+
+const celexOk = results.filter((r) => r.viaCelex && r.level === 'ok').length;
+if (celexOk) {
+  console.log(`ℹ️  ${celexOk} EUR-Lex citation(s) checked by their CELEX number at the EU Publications Office.\n`);
+}
+
+// How much of the bot-walled set this run actually read. From GitHub's
+// runners it is close to none; from another network (see CONTRIBUTING,
+// "Second-network link check") it is most of it — and only a run that reads
+// these pages can notice one of them dying.
+const walled = results.filter((r) => KNOWN_BOTWALL.has(host(r.url)) && !r.viaCelex);
+const walledRead = walled.filter((r) => r.level === 'ok' || r.cat === 'dead').length;
+console.log(`Bot-protected hosts: ${walledRead} of ${walled.length} citation(s) read from this network.\n`);
 
 console.log(
   `Summary: ${okCount} ok · ${errors.length} broken · ${reviews.length} to-review · ` +
